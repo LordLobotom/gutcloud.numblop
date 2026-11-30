@@ -25,19 +25,19 @@ import type { Locale } from './locales'
 export const privacyContact = {
   name: 'Michal Gut (LordLobotom)',
   email: 'numblop@gutcloud.cz',
-  effectiveDate: '2026-08-13',
+  effectiveDate: '2026-11-30',
 } as const
 
 export type PrivacyBlock =
   | { p: string }
   | { h: string }
+  | { link: { label: string; href: string } }
   | { list: string[] }
   | { fields: { label: string; value: string }[] }
 
 export interface PrivacyContent {
   title: string
   effectiveDateLabel: string
-  effectiveDate: string
   intro: string[]
   sections: { heading: string; blocks: PrivacyBlock[] }[]
   meta: { title: string; description: string }
@@ -47,7 +47,6 @@ export interface PrivacyContent {
 const cs: PrivacyContent = {
   title: 'Zásady ochrany soukromí – Numblop',
   effectiveDateLabel: 'Účinné od',
-  effectiveDate: '13. srpna 2026',
   intro: [
     'Numblop je vzdělávací matematická hra, která dětem pomáhá procvičovat násobilku v bezpečném a hravém prostředí.',
     'Tyto zásady vysvětlují, jaké informace Numblop zpracovává, jak s nimi nakládá a jaké možnosti mají uživatelé a jejich rodiče nebo zákonní zástupci.',
@@ -86,7 +85,7 @@ const cs: PrivacyContent = {
         },
         { h: 'Herní data ve vašem zařízení' },
         {
-          p: 'Hra ukládá průběh hraní pouze do soukromého úložiště aplikace ve vašem zařízení. Jde zejména o:',
+          p: 'Hra ukládá průběh hraní do soukromého úložiště aplikace ve vašem zařízení. Jde zejména o:',
         },
         {
           list: [
@@ -103,7 +102,7 @@ const cs: PrivacyContent = {
           ],
         },
         {
-          p: 'Při vypnuté cloudové záloze tyto údaje zůstávají v zařízení; výjimkou je standardní záloha systému Android nebo přenos do nového zařízení, které plně ovládáte nastavením svého účtu Google.',
+          p: '(Android) Při vypnuté cloudové záloze tyto údaje zůstávají v zařízení; výjimkou je standardní záloha systému Android nebo přenos do nového zařízení, které plně ovládáte nastavením svého účtu Google.',
         },
         {
           p: 'Přezdívka slouží pouze k oslovení hráče uvnitř hry a nikde se nezveřejňuje ani nezobrazuje jiným hráčům. Přesto doporučujeme nepoužívat jako přezdívku skutečné jméno, e-mail, telefonní číslo, název školy ani adresu.',
@@ -127,7 +126,7 @@ const cs: PrivacyContent = {
         },
         { h: 'Online žebříčky' },
         {
-          p: 'Aktuální verze hry neobsahuje online žebříček ani veřejný profil. Cloudová záloha je jedinou síťovou funkcí. Pokud by byl žebříček nebo podobná funkce v budoucnu přidán, budou tyto zásady i prohlášení o bezpečnosti dat v Google Play aktualizovány ještě před vydáním takové verze.',
+          p: '(Android) Aktuální verze hry neobsahuje online žebříček ani veřejný profil. Cloudová záloha je jedinou síťovou funkcí. Pokud by byl žebříček nebo podobná funkce v budoucnu přidán, budou tyto zásady i prohlášení o bezpečnosti dat v Google Play aktualizovány ještě před vydáním takové verze.',
         },
       ],
     },
@@ -240,7 +239,7 @@ const cs: PrivacyContent = {
       heading: '7. Služby třetích stran',
       blocks: [
         {
-          p: 'Jedinou součástí třetí strany uvnitř aplikace, která zpracovává údaje uživatelů, jsou Služby her Google Play využité pro dobrovolnou cloudovou zálohu popsanou v části 2. Aplikace neobsahuje žádné reklamní ani analytické SDK.',
+          p: '(Android) Jedinou součástí třetí strany uvnitř aplikace, která zpracovává údaje uživatelů, jsou Služby her Google Play využité pro dobrovolnou cloudovou zálohu popsanou v části 2. Aplikace neobsahuje žádné reklamní ani analytické SDK.',
         },
         {
           p: 'K distribuci aplikace je využíván obchod Google Play. Google jako provozovatel obchodu zpracovává údaje o stažení a instalaci podle vlastních podmínek a zásad ochrany soukromí; tyto údaje nemáme k dispozici v podobě, která by nám umožnila identifikovat jednotlivé hráče.',
@@ -256,7 +255,7 @@ const cs: PrivacyContent = {
           ],
         },
         {
-          p: 'Numblop neprodává osobní údaje třetím stranám. Žádné další služby v současné době využívány nejsou; seznam bude v těchto zásadách udržován aktuální.',
+          p: 'Numblop neprodává osobní údaje třetím stranám.',
         },
       ],
     },
@@ -267,7 +266,7 @@ const cs: PrivacyContent = {
           p: 'Neprodáváme, nepronajímáme ani neobchodujeme s údaji uživatelů.',
         },
         {
-          p: 'Hra nám neodesílá nic, a nemáme tedy z hry co sdílet s poskytovateli služeb ani s dalšími třetími stranami. Jediným přenosem ven z hry je cloudová záloha, která putuje do Her Google Play na vlastní přihlášený účet hráče (viz část 2). Zprávy z kontaktního formuláře předáváme pouze službám nezbytným k jejich doručení do naší schránky (viz části 3 a 7), nikomu jinému. Údaje bychom dále poskytli pouze v rozsahu vyžadovaném platnými právními předpisy.',
+          p: 'Hra nám neodesílá nic, a nemáme tedy z hry co sdílet s poskytovateli služeb ani s dalšími třetími stranami. Zprávy z kontaktního formuláře předáváme pouze službám nezbytným k jejich doručení do naší schránky (viz části 3 a 7), nikomu jinému. Údaje bychom dále poskytli pouze v rozsahu vyžadovaném platnými právními předpisy.',
         },
       ],
     },
@@ -327,7 +326,7 @@ const cs: PrivacyContent = {
       heading: '12. Mezinárodní zpracování údajů',
       blocks: [
         {
-          p: 'Od hry nedostáváme nic, a nedochází tak k žádnému mezinárodnímu přenosu osobních údajů z naší strany. Je-li zapnutá cloudová záloha, přenáší se do společnosti Google a zpracovává se na její infrastruktuře, která se může nacházet i mimo Evropský hospodářský prostor, podle podmínek a záruk společnosti Google.',
+          p: '(Android) Od hry nedostáváme nic, a nedochází tak k žádnému mezinárodnímu přenosu osobních údajů z naší strany. Je-li zapnutá cloudová záloha, přenáší se do společnosti Google a zpracovává se na její infrastruktuře, která se může nacházet i mimo Evropský hospodářský prostor, podle podmínek a záruk společnosti Google.',
         },
         {
           p: 'Zpráva odeslaná kontaktním formulářem prochází službami Web3Forms a Google, jejichž servery se mohou nacházet i mimo Evropský hospodářský prostor. Totéž platí pro přehrávač YouTube, pokud si trailer sami spustíte. Tyto přenosy se řídí podmínkami a zárukami uvedených poskytovatelů.',
@@ -366,13 +365,21 @@ const cs: PrivacyContent = {
         },
       ],
     },
+    {
+      heading: '15. iOS a služby Apple',
+      blocks: [
+        { p: 'Výše uvedené informace o Androidu a Google Play platí pro Android. Tato část se vztahuje na připravovanou verzi pro iOS, která bude distribuována prostřednictvím App Storu. Apple zpracovává údaje o stažení a účtu podle vlastních zásad ochrany soukromí.' },
+        { p: 'Při používání služby Game Center může Apple zpracovávat váš profil Game Center a údaje o herní aktivitě. Pokud je zapnutá synchronizace s iCloudem, Numblop může uložit herní postup na iCloud, abyste jej mohli obnovit a pokračovat na zařízeních přihlášených ke stejnému účtu Apple.' },
+        { p: 'Chcete-li vymazat místní herní data, podržte ikonu Numblopu, vyberte Odstranit aplikaci a poté Smazat aplikaci. Pouhé odložení aplikace místní data zachová. Chcete-li smazat synchronizovaný postup, otevřete Nastavení → [vaše jméno] → iCloud → Úložiště (nebo Spravovat úložiště účtu), vyberte Numblop a smažte jeho data, pokud je v seznamu. Pokud tam smazání není dostupné, napište nám na numblop@gutcloud.cz. Pokud záloha na iCloudu obsahuje Numblop, můžete tuto kopii odstranit samostatně v části Zálohy v úložišti iCloudu. Smazáním aplikace se neodstraní kopie na iCloudu ani údaje o aktivitě v Game Center, které uchovává Apple.' },
+        { link: { label: 'Zásady ochrany soukromí společnosti Apple', href: 'https://www.apple.com/legal/privacy/' } },
+      ],
+    },
   ],
 }
 
 const en: PrivacyContent = {
   title: 'Privacy Policy for Numblop',
   effectiveDateLabel: 'Effective date',
-  effectiveDate: '13 August 2026',
   intro: [
     'Numblop is an educational mathematics game designed to help children practise multiplication in a safe and playful environment.',
     'This Privacy Policy explains what information Numblop processes, how it is used, and what choices users and their parents or legal guardians have.',
@@ -411,7 +418,7 @@ const en: PrivacyContent = {
         },
         { h: 'Game data on your device' },
         {
-          p: "The game stores gameplay information only in the application's private storage on your device. This includes:",
+          p: "The game stores gameplay information in the application's private storage on your device. This includes:",
         },
         {
           list: [
@@ -428,7 +435,7 @@ const en: PrivacyContent = {
           ],
         },
         {
-          p: 'With cloud save switched off, this information stays on the device, apart from the standard Android device backup or device-to-device transfer, which is controlled entirely by your own Google account settings.',
+          p: '(Android) With cloud save switched off, this information stays on the device, apart from the standard Android device backup or device-to-device transfer, which is controlled entirely by your own Google account settings.',
         },
         {
           p: 'The nickname is used solely to address the player inside the game and is never published or shown to other players. Even so, we recommend not using a real name, email address, phone number, school name, or address as a nickname.',
@@ -452,7 +459,7 @@ const en: PrivacyContent = {
         },
         { h: 'Online leaderboards' },
         {
-          p: 'The current version of the game has no online leaderboard and no public profile. Cloud save is the only networked feature. If a leaderboard or a similar feature is ever added, this Privacy Policy and the Google Play Data safety declaration will be updated before that version is released.',
+          p: '(Android) The current version of the game has no online leaderboard and no public profile. Cloud save is the only networked feature. If a leaderboard or a similar feature is ever added, this Privacy Policy and the Google Play Data safety declaration will be updated before that version is released.',
         },
       ],
     },
@@ -565,7 +572,7 @@ const en: PrivacyContent = {
       heading: '7. Third-Party Services',
       blocks: [
         {
-          p: 'The only third-party component inside the application that processes user data is Google Play Games Services, used for the optional cloud save described in section 2. There is no advertising or analytics SDK.',
+          p: '(Android) The only third-party component inside the application that processes user data is Google Play Games Services, used for the optional cloud save described in section 2. There is no advertising or analytics SDK.',
         },
         {
           p: 'Google Play is used to distribute the application. As the store operator, Google processes download and installation information under its own terms and privacy policy; we do not receive that information in a form that would let us identify individual players.',
@@ -583,7 +590,7 @@ const en: PrivacyContent = {
           ],
         },
         {
-          p: 'Numblop does not sell personal information to third parties. No other services are used at this time; this list will be kept up to date in this Privacy Policy.',
+          p: 'Numblop does not sell personal information to third parties.',
         },
       ],
     },
@@ -592,7 +599,7 @@ const en: PrivacyContent = {
       blocks: [
         { p: 'We do not sell, rent, or trade user information.' },
         {
-          p: 'The game sends nothing to us, so we have nothing from it to share with service providers or any other third party. The only transfer out of the game is the cloud-save snapshot, which goes to Google Play Games on the player’s own signed-in account (see section 2). Messages from the contact form are passed only to the services needed to deliver them to our mailbox (see sections 3 and 7), and to no one else. Beyond that, information would only be disclosed to the extent required by applicable law.',
+          p: 'The game sends nothing to us, so we have nothing from it to share with service providers or any other third party. Messages from the contact form are passed only to the services needed to deliver them to our mailbox (see sections 3 and 7), and to no one else. Beyond that, information would only be disclosed to the extent required by applicable law.',
         },
       ],
     },
@@ -652,7 +659,7 @@ const en: PrivacyContent = {
       heading: '12. International Data Processing',
       blocks: [
         {
-          p: 'We receive nothing from the game, so there is no international transfer of personal information on our part. Where cloud save is enabled, the snapshot is transferred to Google and processed on Google’s infrastructure, which may be located outside the European Economic Area, under Google’s own terms and safeguards.',
+          p: '(Android) We receive nothing from the game, so there is no international transfer of personal information on our part. Where cloud save is enabled, the snapshot is transferred to Google and processed on Google’s infrastructure, which may be located outside the European Economic Area, under Google’s own terms and safeguards.',
         },
         {
           p: 'A message submitted through the contact form passes through Web3Forms and Google, whose servers may be located outside the European Economic Area. The same applies to the YouTube player if you choose to start the trailer. Those transfers are governed by the terms and safeguards of those providers.',
@@ -689,6 +696,15 @@ const en: PrivacyContent = {
             { label: 'Country', value: 'Czech Republic' },
           ],
         },
+      ],
+    },
+    {
+      heading: '15. iOS and Apple services',
+      blocks: [
+        { p: 'The Android and Google Play descriptions above apply to Android. This section covers the planned iOS release, which will be distributed through the App Store. Apple processes download and account information under its own privacy policy.' },
+        { p: 'When you use Game Center, Apple may process your Game Center profile and gameplay activity. When iCloud sync is enabled, Numblop may store your game progress in iCloud so you can restore it and continue playing on devices signed in to the same Apple Account.' },
+        { p: 'To erase local game data, touch and hold Numblop, then choose Remove App and Delete App. Offloading keeps local data. To erase synced progress, go to Settings → [your name] → iCloud → Storage (or Manage Account Storage), select Numblop and delete its data if listed. If deletion is unavailable there, contact us at numblop@gutcloud.cz. If iCloud Backup includes Numblop, you can remove that copy separately under Backups in iCloud storage. Deleting the app does not erase iCloud copies or Game Center activity held by Apple.' },
+        { link: { label: 'Apple Privacy Policy', href: 'https://www.apple.com/legal/privacy/' } },
       ],
     },
   ],

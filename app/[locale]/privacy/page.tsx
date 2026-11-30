@@ -60,6 +60,15 @@ function Block({ block }: { block: PrivacyBlock }) {
       </ul>
     )
   }
+  if ('link' in block) {
+    return (
+      <p>
+        <a href={block.link.href} className="text-accent underline">
+          {block.link.label}
+        </a>
+      </p>
+    )
+  }
   if ('fields' in block) {
     return (
       <dl className="rounded-xl border border-border bg-card px-5 py-4">
@@ -96,6 +105,12 @@ export default async function PrivacyPage({
     notFound()
   }
   const content = getPrivacyContent(locale)
+  const effectiveDate = new Intl.DateTimeFormat(locale, {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(privacyContact.effectiveDate))
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-14 sm:py-20">
@@ -103,7 +118,7 @@ export default async function PrivacyPage({
       <p className="mt-3 text-sm text-muted-foreground">
         {content.effectiveDateLabel}:{' '}
         <time dateTime={privacyContact.effectiveDate}>
-          {content.effectiveDate}
+          {effectiveDate}
         </time>
       </p>
       <div className="mt-6 space-y-4 text-muted-foreground">
