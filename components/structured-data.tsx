@@ -180,13 +180,14 @@ export function ArticleJsonLd({
         '@type': 'BlogPosting',
         headline: article.title,
         description: article.metaDescription,
-        image: article.image ? absoluteUrl(article.image.src) : undefined,
+        image: absoluteUrl(article.image?.src ?? OG_IMAGE_PATH),
         datePublished: article.published,
         dateModified: article.updated,
         inLanguage: locale,
         author: { '@type': 'Person', name: AUTHOR_NAME },
         publisher: { '@id': ORGANIZATION_ID },
         isPartOf: { '@id': `${SITE_URL}/${locale}/blog/#blog` },
+        about: { '@id': APP_ID, name: SITE_NAME },
         mainEntityOfPage: { '@type': 'WebPage', '@id': absoluteUrl(path) },
         video: article.video
           ? {

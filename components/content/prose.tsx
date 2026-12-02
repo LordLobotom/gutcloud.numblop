@@ -1,4 +1,5 @@
 import type { Block, Section } from '@/lib/content'
+import { Button } from '@/components/ui/button'
 
 // One renderer for every long-form page: guides, articles and anything added
 // later. Mirrors the block idiom the privacy policy already uses.
@@ -29,6 +30,13 @@ export function ProseSections({ sections }: { sections: Section[] }) {
               <ProseBlock key={index} block={block} />
             ))}
           </div>
+          {section.externalLink && (
+            <Button asChild size="sm" variant="outline" className="mt-4 rounded-full">
+              <a href={section.externalLink.href} target="_blank" rel="noopener noreferrer">
+                {section.externalLink.label}
+              </a>
+            </Button>
+          )}
         </section>
       ))}
     </>

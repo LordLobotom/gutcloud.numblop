@@ -6,9 +6,9 @@ export const GOOGLE_PLAY_APP_ID = 'cz.gutcloud.numblop'
 
 export const GOOGLE_PLAY_URL = `https://play.google.com/store/apps/details?id=${GOOGLE_PLAY_APP_ID}`
 
-// The Godot web export, served by the same nginx from ../Numblop's build. It is
-// the only way to play on iOS and desktop until a native build exists, so it is
-// a first-class option here, not a fallback.
+export const APP_STORE_URL = 'https://apps.apple.com/app/6840947873'
+
+// The Godot web export, served by the same nginx from ../Numblop's build.
 export const WEB_BUILD_URL = '/play/'
 
 export const INSTAGRAM_URL = 'https://www.instagram.com/numblopgame'

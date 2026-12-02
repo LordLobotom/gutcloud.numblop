@@ -37,6 +37,10 @@ import vi from './locales/vi.json'
 import id from './locales/id.json'
 import hu from './locales/hu.json'
 import { halloweenArticles } from './halloween'
+import {
+  beyondTheIslandsArticles,
+  getBeyondTheIslandsAvailability,
+} from './releases/beyond-the-islands'
 
 export * from './types'
 
@@ -69,7 +73,19 @@ const catalog = Object.fromEntries(
     locale,
     {
       ...baseCatalog[locale],
-      articles: [...baseCatalog[locale].articles, halloweenArticles[locale]],
+      faq: {
+        ...baseCatalog[locale].faq,
+        items: baseCatalog[locale].faq.items.map((item) =>
+          item.question.includes('iOS')
+            ? { ...item, answer: getBeyondTheIslandsAvailability(locale) }
+            : item,
+        ),
+      },
+      articles: [
+        ...baseCatalog[locale].articles,
+        halloweenArticles[locale],
+        beyondTheIslandsArticles[locale],
+      ],
     },
   ]),
 ) as ContentCatalog
@@ -220,6 +236,7 @@ export function readingTimeMinutes(article: Article): number {
         return [block.h3]
       }),
     ),
+    ...(article.outro ?? []),
   ]
     .join(' ')
     .split(/\s+/).length

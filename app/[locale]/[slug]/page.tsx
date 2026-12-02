@@ -1,15 +1,13 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import { Globe, Smartphone } from 'lucide-react'
 import { Breadcrumbs } from '@/components/content/breadcrumbs'
 import { ProseIntro, ProseSections } from '@/components/content/prose'
 import { RelatedContent } from '@/components/content/related'
 import { BreadcrumbJsonLd, GuideJsonLd } from '@/components/structured-data'
-import { Button } from '@/components/ui/button'
+import { PlatformButtons } from '@/components/landing/platform-buttons'
 import { getDictionary, isLocale } from '@/lib/i18n/dictionary'
 import { locales, type Locale } from '@/lib/i18n/locales'
-import { GOOGLE_PLAY_URL, WEB_BUILD_URL } from '@/lib/links'
 import {
   alternateOpenGraphLocales,
   localeAlternatesFromPaths,
@@ -134,24 +132,8 @@ export default async function GuidePage({
         <aside className="mt-12 rounded-2xl border border-accent/40 bg-secondary/60 px-6 py-6">
           <h2 className="text-lg font-semibold">{page.cta.heading}</h2>
           <p className="mt-2 text-muted-foreground">{page.cta.body}</p>
-          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-            <Button asChild size="lg" className="rounded-full font-semibold">
-              <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                <Smartphone className="size-5" aria-hidden="true" />
-                {dict.hero.googlePlay}
-              </a>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="rounded-full font-semibold"
-            >
-              <a href={WEB_BUILD_URL}>
-                <Globe className="size-5" aria-hidden="true" />
-                {dict.hero.playWeb}
-              </a>
-            </Button>
+          <div className="mt-5">
+            <PlatformButtons dict={dict} />
           </div>
         </aside>
 

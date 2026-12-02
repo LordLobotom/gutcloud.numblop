@@ -5,7 +5,6 @@ import { Highlights } from '@/components/landing/highlights'
 import { HowItWorks } from '@/components/landing/how-it-works'
 import { WhyAdaptive } from '@/components/landing/why-adaptive'
 import { Screenshots } from '@/components/landing/screenshots'
-import { Download } from '@/components/landing/download'
 import { Trailer } from '@/components/landing/trailer'
 import { ClosingCta } from '@/components/landing/closing-cta'
 import { Faq } from '@/components/landing/faq'
@@ -65,6 +64,7 @@ export default async function LocalePage({
   }
   const dict = getDictionary(locale)
   const content = getLocaleContent(locale)
+  const update = getArticle(locale, 'beyond-the-islands')
   const halloween = getArticle(locale, 'halloween-cosmetics')
 
   return (
@@ -74,14 +74,16 @@ export default async function LocalePage({
       <main>
         <Hero
           dict={dict}
+          update={{
+            href: articlePath(locale, update.id),
+            label: update.linkLabel,
+            image: update.image,
+          }}
           halloween={{
             href: articlePath(locale, halloween.id),
             label: halloween.linkLabel,
           }}
         />
-        {/* Getting people into the game is the point of the page, so the store
-            and browser links sit above the pitch, not after it. */}
-        <Download dict={dict} />
         <Trailer dict={dict.trailer} />
         <Highlights dict={dict} locale={locale} />
         <HowItWorks dict={dict} />

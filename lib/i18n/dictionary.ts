@@ -17,23 +17,12 @@ export interface Dictionary {
     tagline: string
     slogan: string
     shortDescription: string
-    badge: string
-    googlePlay: string
-    playWeb: string
     privacy: string
   }
   download: {
-    heading: string
-    subheading: string
-    androidTitle: string
-    androidBody: string
-    androidCta: string
     webTitle: string
-    webBody: string
     webCta: string
-    iosNote: string
     bottomHeading: string
-    bottomSubheading: string
   }
   trailer: {
     heading: string
@@ -121,28 +110,12 @@ const cs: Dictionary = {
     slogan: 'Učení je cesta – sleduj svůj pokrok',
     shortDescription:
       'Adaptivní hra pro procvičování a automatizaci násobilky. Přizpůsobuje se pokroku dítěte a vede k jistému vybavování násobilkových spojů.',
-    badge: 'Nově na Google Play',
-    googlePlay: 'Stáhnout na Google Play',
-    playWeb: 'Hrát v prohlížeči',
     privacy: 'Pokrok zůstává v tomto zařízení.',
   },
   download: {
-    heading: 'Kde si Numblop zahrajete',
-    subheading:
-      'Na Androidu si hru stáhnete z Google Play. Na iPhonu, iPadu i počítači ji spustíte rovnou v prohlížeči – zdarma, bez instalace a bez registrace.',
-    androidTitle: 'Android',
-    androidBody:
-      'Plná verze z obchodu Google Play. Zdarma, bez reklam a bez nákupů v aplikaci.',
-    androidCta: 'Stáhnout na Google Play',
-    webTitle: 'iPhone, iPad a počítač',
-    webBody:
-      'Numblop běží přímo v prohlížeči. Stačí kliknout a hrát – nic se nestahuje ani nezakládá.',
-    webCta: 'Hrát v prohlížeči',
-    iosNote:
-      'Samostatná aplikace pro iOS zatím není. Verze v prohlížeči je plnohodnotná náhrada.',
+    webTitle: 'Prohlížeč',
+    webCta: 'Hrát',
     bottomHeading: 'Pusťte se do násobilky ještě dnes',
-    bottomSubheading:
-      'Stáhněte si Numblop na Google Play, nebo si ho hned vyzkoušejte v prohlížeči.',
   },
   trailer: {
     heading: 'Podívejte se na trailer',
@@ -273,28 +246,12 @@ const en: Dictionary = {
     slogan: 'Learning is a journey – watch your progress',
     shortDescription:
       'An adaptive game for practising and automatising the times tables. It adapts to each child’s progress and leads to confident, instant recall.',
-    badge: 'Now on Google Play',
-    googlePlay: 'Get it on Google Play',
-    playWeb: 'Play in your browser',
     privacy: 'Progress stays on this device.',
   },
   download: {
-    heading: 'Where to play Numblop',
-    subheading:
-      'On Android, download it from Google Play. On iPhone, iPad and desktop, start it straight in the browser – free, no install, no sign-up.',
-    androidTitle: 'Android',
-    androidBody:
-      'The full version from the Google Play store. Free, with no ads and no in-app purchases.',
-    androidCta: 'Get it on Google Play',
-    webTitle: 'iPhone, iPad and desktop',
-    webBody:
-      'Numblop runs right in the browser. Click and play – nothing to download, nothing to sign up for.',
-    webCta: 'Play in your browser',
-    iosNote:
-      'There is no separate iOS app yet. The browser version is the full game.',
+    webTitle: 'Browser',
+    webCta: 'Play',
     bottomHeading: 'Start practising today',
-    bottomSubheading:
-      'Download Numblop from Google Play, or try it right now in your browser.',
   },
   trailer: {
     heading: 'Watch the trailer',

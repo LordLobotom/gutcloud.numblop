@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { articlePath } from '@/lib/content'
 import Image from 'next/image'
 import {
   ChevronRight,
@@ -13,6 +14,7 @@ import {
   Youtube,
 } from 'lucide-react'
 import {
+  APP_STORE_URL,
   FACEBOOK_URL,
   GOOGLE_PLAY_URL,
   INSTAGRAM_URL,
@@ -24,12 +26,12 @@ import {
 export const metadata: Metadata = {
   title: 'Numblop Links – Play & Follow',
   description:
-    'Play Numblop, get the Android app and follow the multiplication adventure on social media.',
+    'Find Numblop on Android, iOS, and the web, and follow the multiplication game on social media.',
   alternates: { canonical: '/links/' },
   openGraph: {
     title: 'Numblop Links – Play & Follow',
     description:
-      'Play Numblop, get the Android app and follow us on social media.',
+      'Find Numblop on Android, iOS, and the web, and follow the multiplication game on social media.',
     url: '/links/',
     siteName: 'Numblop',
     type: 'website',
@@ -39,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Numblop Links – Play & Follow',
     description:
-      'Play Numblop, get the Android app and follow us on social media.',
+      'Find Numblop on Android, iOS, and the web, and follow the multiplication game on social media.',
     images: ['/og-image.png'],
   },
 }
@@ -154,10 +156,23 @@ export default function LinksPage() {
             external
           />
           <LinkCard
+            href={APP_STORE_URL}
+            icon={<Smartphone className="size-6" aria-hidden="true" />}
+            title="Numblop on the App Store"
+            subtitle="iOS launch · December 12, 2026"
+            external
+          />
+          <LinkCard
             href={WEB_BUILD_URL}
             icon={<Gamepad2 className="size-6" aria-hidden="true" />}
             title="Play Numblop online"
             subtitle="Jump straight into the game"
+          />
+          <LinkCard
+            href={articlePath('en', 'beyond-the-islands')}
+            icon={<Gamepad2 className="size-6" aria-hidden="true" />}
+            title="Beyond the Islands Update"
+            subtitle="Read the release notes"
           />
           <LinkCard
             href="/"

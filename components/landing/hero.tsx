@@ -1,10 +1,10 @@
 'use client'
 
 import Image from 'next/image'
-import { ArrowRight, Ghost, Globe, ShieldCheck, Smartphone } from 'lucide-react'
+import { ArrowRight, Ghost, ShieldCheck } from 'lucide-react'
 import { useEffect, useState } from 'react'
-import { Button } from '@/components/ui/button'
-import { GOOGLE_PLAY_URL, WEB_BUILD_URL } from '@/lib/links'
+import { PlatformButtons } from '@/components/landing/platform-buttons'
+import type { ContentImage } from '@/lib/content'
 import type { Dictionary } from '@/lib/i18n/dictionary'
 import { cn } from '@/lib/utils'
 
@@ -14,8 +14,10 @@ const HALLOWEEN_END = Date.parse('2026-11-08T00:00:00Z')
 export function Hero({
   dict,
   halloween,
+  update,
 }: {
   dict: Dictionary
+  update: { href: string; label: string; image?: ContentImage }
   halloween: { href: string; label: string }
 }) {
   // The landing page is a static export, so the browser owns the short-lived
@@ -95,56 +97,48 @@ export function Hero({
         <p className="text-sm font-medium uppercase tracking-widest text-accent">
           {dict.hero.slogan}
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-2">
-          <p className="rounded-full border border-accent/40 bg-secondary px-4 py-1 text-sm font-semibold text-secondary-foreground">
-            {dict.hero.badge}
-          </p>
-          {showHalloween && (
-            <a
-              href={halloween.href}
-              className="inline-flex items-center gap-1.5 rounded-full border border-orange-300/70 bg-orange-100/90 px-4 py-1 text-sm font-semibold text-orange-950 shadow-xs transition-colors hover:bg-orange-200 focus-visible:ring-[3px] focus-visible:ring-orange-500/40 focus-visible:outline-none dark:border-orange-700/70 dark:bg-orange-950/80 dark:text-orange-100 dark:hover:bg-orange-900"
-            >
-              <Ghost className="size-4" aria-hidden="true" />
-              {halloween.label}
-              <ArrowRight className="size-3.5" aria-hidden="true" />
-            </a>
-          )}
-        </div>
+        {showHalloween && (
+          <a
+            href={halloween.href}
+            className="inline-flex items-center gap-1.5 rounded-full border border-orange-300/70 bg-orange-100/90 px-4 py-1 text-sm font-semibold text-orange-950 shadow-xs transition-colors hover:bg-orange-200 focus-visible:ring-[3px] focus-visible:ring-orange-500/40 focus-visible:outline-none dark:border-orange-700/70 dark:bg-orange-950/80 dark:text-orange-100 dark:hover:bg-orange-900"
+          >
+            <Ghost className="size-4" aria-hidden="true" />
+            {halloween.label}
+            <ArrowRight className="size-3.5" aria-hidden="true" />
+          </a>
+        )}
         <h1 className="max-w-2xl text-4xl font-semibold leading-tight sm:text-5xl">
           {dict.hero.tagline}
         </h1>
         <p className="max-w-xl text-lg text-muted-foreground">
           {dict.hero.shortDescription}
         </p>
-        {/* Both platforms up front: Google Play for Android, the web build for
-            iOS and desktop, where there is no native app to send people to. */}
-        <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-          <Button
-            asChild
-            size="lg"
-            className="h-14 rounded-full px-10 text-lg font-semibold shadow-lg shadow-primary/30"
-          >
-            <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
-              <Smartphone className="size-5" aria-hidden="true" />
-              {dict.hero.googlePlay}
-            </a>
-          </Button>
-          <Button
-            asChild
-            size="lg"
-            variant="outline"
-            className="h-14 rounded-full px-10 text-lg font-semibold"
-          >
-            <a href={WEB_BUILD_URL}>
-              <Globe className="size-5" aria-hidden="true" />
-              {dict.hero.playWeb}
-            </a>
-          </Button>
+        <div id="get" className="flex w-full scroll-mt-20 justify-center">
+          <PlatformButtons dict={dict} />
         </div>
         <p className="flex items-center gap-2 text-sm text-muted-foreground">
           <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
           {dict.hero.privacy}
         </p>
+        <a
+          href={update.href}
+          className="w-full max-w-sm overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-colors hover:border-accent/60 hover:bg-secondary focus-visible:ring-[3px] focus-visible:ring-ring/50"
+        >
+          {update.image && (
+            <Image
+              src={update.image.src}
+              alt=""
+              width={update.image.width}
+              height={update.image.height}
+              sizes="(min-width: 416px) 384px, calc(100vw - 32px)"
+              className="h-auto w-full"
+            />
+          )}
+          <span className="flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold">
+            {update.label}
+            <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+          </span>
+        </a>
       </div>
     </section>
   )

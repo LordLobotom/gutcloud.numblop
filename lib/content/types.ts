@@ -13,6 +13,7 @@ export type Block = { p: string } | { list: string[] } | { h3: string }
 export interface Section {
   heading: string
   blocks: Block[]
+  externalLink?: { href: string; label: string }
 }
 
 // The three evergreen guides. Slugs and framing are localized per market, but
@@ -20,7 +21,7 @@ export interface Section {
 export const seoPageIds = ['practice', 'play', 'progress'] as const
 export type SeoPageId = (typeof seoPageIds)[number]
 
-export const articleIds = ['without-rote', 'halloween-cosmetics'] as const
+export const articleIds = ['without-rote', 'halloween-cosmetics', 'beyond-the-islands'] as const
 export type ArticleId = (typeof articleIds)[number]
 
 export interface ContentImage {
@@ -61,6 +62,8 @@ export interface SeoPage extends ContentDoc {
 export interface Article extends ContentDoc {
   id: ArticleId
   published: string
+  release?: { date: string; label: string; displayDate: string }
+  outro?: string[]
   /** Practical summary rendered as a highlighted list under the intro. */
   takeaways: string[]
   /** Optional first-party video shown behind a privacy-preserving click facade. */

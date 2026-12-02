@@ -1,16 +1,15 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, Globe, Smartphone } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { Breadcrumbs } from '@/components/content/breadcrumbs'
 import { ProseIntro, ProseSections } from '@/components/content/prose'
 import { RelatedContent } from '@/components/content/related'
 import { ArticleVideo } from '@/components/content/video'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/structured-data'
-import { Button } from '@/components/ui/button'
+import { PlatformButtons } from '@/components/landing/platform-buttons'
 import { getDictionary, isLocale } from '@/lib/i18n/dictionary'
 import type { Locale } from '@/lib/i18n/locales'
-import { GOOGLE_PLAY_URL, WEB_BUILD_URL } from '@/lib/links'
 import {
   alternateOpenGraphLocales,
   localeAlternatesFromPaths,
@@ -130,6 +129,12 @@ export default async function ArticlePage({
           )}
         </p>
 
+        {article.release && (
+          <p className="mt-4 flex flex-wrap items-baseline gap-x-2 font-semibold">
+            <span>{article.release.label}</span>
+            <time dateTime={article.release.date}>{article.release.displayDate}</time>
+          </p>
+        )}
         <ProseIntro paragraphs={article.intro} />
 
         {article.image && (
@@ -145,42 +150,26 @@ export default async function ArticlePage({
 
         {article.video && <ArticleVideo video={article.video} />}
 
-        <section className="mt-10 rounded-2xl border border-border bg-muted/40 px-6 py-5">
-          <h2 className="text-lg font-semibold">
-            {content.ui.takeawaysHeading}
-          </h2>
-          <ul className="mt-3 ml-5 list-disc space-y-2 text-muted-foreground">
-            {article.takeaways.map((takeaway) => (
-              <li key={takeaway}>{takeaway}</li>
-            ))}
-          </ul>
-        </section>
+        {article.takeaways.length > 0 && (
+          <section className="mt-10 rounded-2xl border border-border bg-muted/40 px-6 py-5">
+            <h2 className="text-lg font-semibold">
+              {content.ui.takeawaysHeading}
+            </h2>
+            <ul className="mt-3 ml-5 list-disc space-y-2 text-muted-foreground">
+              {article.takeaways.map((takeaway) => (
+                <li key={takeaway}>{takeaway}</li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <ProseSections sections={article.sections} />
+        {article.outro && <ProseIntro paragraphs={article.outro} />}
 
         <aside className="mt-12 rounded-2xl border border-accent/40 bg-secondary/60 px-6 py-6">
           <h2 className="text-lg font-semibold">{dict.download.bottomHeading}</h2>
-          <p className="mt-2 text-muted-foreground">
-            {dict.download.bottomSubheading}
-          </p>
-          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-            <Button asChild size="lg" className="rounded-full font-semibold">
-              <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                <Smartphone className="size-5" aria-hidden="true" />
-                {dict.hero.googlePlay}
-              </a>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="rounded-full font-semibold"
-            >
-              <a href={WEB_BUILD_URL}>
-                <Globe className="size-5" aria-hidden="true" />
-                {dict.hero.playWeb}
-              </a>
-            </Button>
+          <div className="mt-5">
+            <PlatformButtons dict={dict} />
           </div>
         </aside>
 

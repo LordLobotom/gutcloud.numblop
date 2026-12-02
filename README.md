@@ -30,13 +30,10 @@ an adaptive multiplication-practice game for children built in Godot
   localized surrounding copy and alt text.
 - Brand: lime `#b9ef45` (solid fills only on light backgrounds — it fails
   contrast as text on white), Fredoka font with `latin-ext` for Czech diacritics.
-- **Getting people into the game** is what the page is for. Two destinations,
-  both first-class, defined once in `lib/links.ts`: the Google Play listing
-  (`cz.gutcloud.numblop`) for Android, and the Godot web export at `/play/` for
-  iOS and desktop, where there is no native build. They appear together in the
-  hero, in the `#get` section (`components/landing/download.tsx`) and in the
-  closing CTA; the header button points at `/<locale>/#get` rather than straight
-  at the store, so an iPhone visitor is not sent to an app they cannot install.
+- **Getting people into the game** is what the page is for. Store and web URLs
+  live in `lib/links.ts`. The landing page, blog posts, and guides share
+  the Android, iOS, and browser buttons. The header button points to the
+  hero’s buttons at `/<locale>/#get`.
 - **Trailer** (`components/landing/trailer.tsx`): a click-to-load facade, not an
   embed. The poster (`public/trailer-poster.webp`) is a local copy of the YouTube
   thumbnail — unlike the rest of `public/`, it does *not* come from
@@ -85,7 +82,9 @@ regeneration.
 - Blog at `/<locale>/blog/`, articles at `/<locale>/blog/<localized-slug>/`,
   with `BlogPosting` markup, breadcrumbs and publication dates. Add a post by
   extending `articleIds` and every locale file; routes, sitemap, hreflang and
-  related-links all follow automatically.
+  related-links all follow automatically. Release announcements can keep all
+  translations in one file under `lib/content/releases/`, then register the post
+  and add its paths to `lib/i18n/generated/content-routes.json`.
 - Cross-links are generated (`relatedLinks`, `guideLinks`), never authored, so a
   new page is linked from its siblings the moment it exists.
 - Structured data is centralised in `components/structured-data.tsx` and shares

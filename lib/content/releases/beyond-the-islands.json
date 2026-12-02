@@ -1,0 +1,2522 @@
+{
+  "en": {
+    "slug": "beyond-the-islands-update",
+    "title": "Beyond the Islands Update",
+    "platform": "Numblop launches on iOS on {date}. Play Numblop on Android via Google Play, in a web browser, or on iOS via the App Store from launch day.",
+    "summary": "The update adds four backgrounds, four music tracks, interactive scenery, and the Grumpy outfit collection to Numblop’s ad-free multiplication game.",
+    "sections": [
+      {
+        "heading": "New Platform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop is coming to iOS on {date}!"
+          },
+          {
+            "p": "With the addition of iOS, Numblop will be available across three platforms:"
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Web Browser"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "New Backgrounds & Music",
+        "blocks": [
+          {
+            "p": "Customize your experience with four new unlockable themes:"
+          },
+          {
+            "list": [
+              "Forest",
+              "Sea",
+              "Space",
+              "Winter"
+            ]
+          },
+          {
+            "p": "Unlock four backgrounds and four music tracks, preview them before unlocking, and freely mix and match your favorites. All themes are available offline."
+          }
+        ]
+      },
+      {
+        "heading": "New Cosmetic Collection – Grumpy",
+        "blocks": [
+          {
+            "p": "Give Numblop a mischievous new look with four new cosmetic items:"
+          },
+          {
+            "list": [
+              "Grumpy Hat",
+              "Grumpy Glasses",
+              "Grumpy Necklace",
+              "Grumpy Shoes"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interactive Environments",
+        "blocks": [
+          {
+            "list": [
+              "Tap or hold the scenery to trigger themed particle effects.",
+              "Discover unique visual effects for each environment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Redesigned Outfit Shop",
+        "blocks": [
+          {
+            "list": [
+              "New illustrated category tabs.",
+              "Full background previews.",
+              "Playable music previews.",
+              "Improved browsing and customization experience."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Achievements & Collections",
+        "blocks": [
+          {
+            "list": [
+              "Two new collection trophies for backgrounds and music.",
+              "Completely redesigned artwork for all 27 trophies.",
+              "Four accessory collection goals now require one fewer item."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Performance & Quality of Life",
+        "blocks": [
+          {
+            "list": [
+              "Reduced Android download size.",
+              "Improved save recovery and reliability.",
+              "Fixed an issue when interrupting the opening animation."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Release date",
+    "intro": [
+      "New worlds. New sounds. New outfits. A whole new platform.",
+      "This update brings new customization options, interactive environments, collectible rewards, and an important milestone for Numblop – the expansion to iOS."
+    ],
+    "outro": [
+      "More worlds to explore. More rewards to collect. More ways to play.",
+      "Numblop remains focused on making multiplication practice fun, rewarding, and accessible – without ads.",
+      "See you on {date}!",
+      "Thank you for playing and supporting Numblop!"
+    ]
+  },
+  "cs": {
+    "slug": "aktualizace-za-hranicemi-ostrovu",
+    "title": "Aktualizace Za hranicemi ostrovů",
+    "platform": "Numblop vychází pro iOS {date}. Hrát můžete na Androidu z Google Play, ve webovém prohlížeči a ode dne vydání i na iOS z App Storu.",
+    "summary": "Aktualizace přidává do hry na procvičování násobilky bez reklam čtyři pozadí, čtyři hudební skladby, interaktivní prostředí a kolekci doplňků Grumpy.",
+    "sections": [
+      {
+        "heading": "Nová platforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop vychází pro iOS {date}."
+          },
+          {
+            "p": "S příchodem na iOS bude Numblop dostupný na třech platformách."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webový prohlížeč"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nová pozadí a hudba",
+        "blocks": [
+          {
+            "p": "Přizpůsobte si hru pomocí čtyř odemykatelných témat."
+          },
+          {
+            "list": [
+              "Les",
+              "Moře",
+              "Vesmír",
+              "Zima"
+            ]
+          },
+          {
+            "p": "Odemkněte čtyři pozadí a čtyři skladby. Než je odemknete, prohlédněte si je nebo si je poslechněte. Potom je libovolně kombinujte. Všechna témata fungují offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nová kolekce doplňků – Grumpy",
+        "blocks": [
+          {
+            "p": "Dodejte Numblopovi rošťácký vzhled pomocí čtyř nových doplňků."
+          },
+          {
+            "list": [
+              "Klobouk Grumpy",
+              "Brýle Grumpy",
+              "Náhrdelník Grumpy",
+              "Boty Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktivní prostředí",
+        "blocks": [
+          {
+            "list": [
+              "Klepnutím nebo podržením prstu na scéně spustíte tematické částicové efekty.",
+              "Objevte jedinečné vizuální efekty každého prostředí."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Přepracovaný obchod s doplňky",
+        "blocks": [
+          {
+            "list": [
+              "Nové ilustrované záložky kategorií.",
+              "Náhledy celých pozadí.",
+              "Přehratelné ukázky hudby.",
+              "Pohodlnější procházení obchodu a přizpůsobení hry."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Trofeje a sbírky",
+        "blocks": [
+          {
+            "list": [
+              "Dvě nové sběratelské trofeje za pozadí a hudbu.",
+              "Zcela nová grafika všech 27 trofejí.",
+              "Čtyři cíle pro sbírání doplňků vyžadují o jeden předmět méně."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Výkon a další vylepšení",
+        "blocks": [
+          {
+            "list": [
+              "Menší velikost souboru ke stažení na Androidu.",
+              "Spolehlivější ukládání a obnova uloženého postupu.",
+              "Oprava chyby při přerušení úvodní animace."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Datum vydání",
+    "intro": [
+      "Nové světy. Nová hudba. Nové doplňky. A další platforma.",
+      "Aktualizace přináší nové možnosti přizpůsobení, interaktivní prostředí, sběratelské odměny a důležitý milník pro Numblop – vydání na iOS."
+    ],
+    "outro": [
+      "Více světů k prozkoumání. Více odměn ke sbírání. Více způsobů, jak hrát.",
+      "Numblop dál přináší zábavné, přístupné procvičování násobilky s odměnami a bez reklam.",
+      "Uvidíme se {date}!",
+      "Děkujeme, že hrajete a podporujete Numblop!"
+    ]
+  },
+  "sk": {
+    "slug": "aktualizacia-za-hranicami-ostrovov",
+    "title": "Aktualizácia Za hranicami ostrovov",
+    "platform": "Numblop vychádza pre iOS {date}. Hrať môžete na Androide z Google Play, vo webovom prehliadači a odo dňa vydania aj na iOS z App Storu.",
+    "summary": "Do hry na precvičovanie násobilky bez reklám pribúdajú štyri pozadia, štyri skladby, interaktívne prostredia a kolekcia Grumpy.",
+    "sections": [
+      {
+        "heading": "Nová platforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop vychádza pre iOS {date}."
+          },
+          {
+            "p": "S príchodom na iOS bude Numblop dostupný na troch platformách."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webový prehliadač"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nové pozadia a hudba",
+        "blocks": [
+          {
+            "p": "Prispôsobte si hru pomocou štyroch odomykateľných tém."
+          },
+          {
+            "list": [
+              "Les",
+              "More",
+              "Vesmír",
+              "Zima"
+            ]
+          },
+          {
+            "p": "Štyri pozadia a štyri skladby si môžete prezrieť alebo vypočuť pred odomknutím a potom ľubovoľne kombinovať. Všetky témy fungujú offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nová kolekcia doplnkov – Grumpy",
+        "blocks": [
+          {
+            "p": "Dodajte Numblopovi šibalský vzhľad so štyrmi novými doplnkami."
+          },
+          {
+            "list": [
+              "Klobúk Grumpy",
+              "Okuliare Grumpy",
+              "Náhrdelník Grumpy",
+              "Topánky Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktívne prostredia",
+        "blocks": [
+          {
+            "list": [
+              "Ťuknutím alebo podržaním prsta na scéne spustíte tematické časticové efekty.",
+              "Objavte jedinečné vizuálne efekty každého prostredia."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Vynovený obchod s doplnkami",
+        "blocks": [
+          {
+            "list": [
+              "Nové ilustrované karty kategórií.",
+              "Náhľady celých pozadí.",
+              "Prehrateľné ukážky hudby.",
+              "Pohodlnejšie prehliadanie obchodu a prispôsobenie hry."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Trofeje a zbierky",
+        "blocks": [
+          {
+            "list": [
+              "Dve nové zberateľské trofeje za pozadia a hudbu.",
+              "Úplne nová grafika všetkých 27 trofejí.",
+              "Štyri ciele zbierania doplnkov vyžadujú o jeden predmet menej."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Výkon a ďalšie vylepšenia",
+        "blocks": [
+          {
+            "list": [
+              "Menší súbor na stiahnutie pre Android.",
+              "Spoľahlivejšie ukladanie a obnova postupu.",
+              "Oprava chyby pri prerušení úvodnej animácie."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Dátum vydania",
+    "intro": [
+      "Nové svety. Nová hudba. Nové doplnky. A ďalšia platforma.",
+      "Aktualizácia prináša nové možnosti prispôsobenia, interaktívne prostredia, zberateľské odmeny a dôležitý míľnik pre Numblop – vydanie pre iOS."
+    ],
+    "outro": [
+      "Viac svetov na objavovanie. Viac odmien na zbieranie. Viac spôsobov, ako hrať.",
+      "Numblop aj naďalej ponúka zábavné a dostupné precvičovanie násobilky s odmenami a bez reklám.",
+      "Uvidíme sa {date}!",
+      "Ďakujeme, že hráte a podporujete Numblop!"
+    ]
+  },
+  "de": {
+    "slug": "update-jenseits-der-inseln",
+    "title": "Update „Jenseits der Inseln“",
+    "platform": "Numblop erscheint am {date} für iOS. Spiele auf Android über Google Play, im Webbrowser oder ab dem Start auf iOS über den App Store.",
+    "summary": "Das werbefreie Einmaleins-Spiel erhält vier Hintergründe, vier Musikstücke, interaktive Kulissen und die Grumpy-Kollektion.",
+    "sections": [
+      {
+        "heading": "Neue Plattform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop erscheint am {date} für iOS."
+          },
+          {
+            "p": "Mit dem Start auf iOS ist Numblop auf drei Plattformen verfügbar."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webbrowser"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Neue Hintergründe und Musik",
+        "blocks": [
+          {
+            "p": "Gestalte dein Spiel mit vier freischaltbaren Themen."
+          },
+          {
+            "list": [
+              "Wald",
+              "Meer",
+              "Weltraum",
+              "Winter"
+            ]
+          },
+          {
+            "p": "Sieh dir die vier Hintergründe an und höre in die vier Musikstücke hinein, bevor du sie freischaltest. Danach kannst du sie frei kombinieren. Alle Themen funktionieren offline."
+          }
+        ]
+      },
+      {
+        "heading": "Neue Outfit-Kollektion – Grumpy",
+        "blocks": [
+          {
+            "p": "Verpass Numblop mit vier neuen Accessoires einen frechen Look."
+          },
+          {
+            "list": [
+              "Grumpy-Hut",
+              "Grumpy-Brille",
+              "Grumpy-Halskette",
+              "Grumpy-Schuhe"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktive Kulissen",
+        "blocks": [
+          {
+            "list": [
+              "Tippe auf die Kulisse oder halte sie gedrückt, um passende Partikeleffekte auszulösen.",
+              "Entdecke die eigenen visuellen Effekte jeder Umgebung."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Überarbeiteter Outfit-Shop",
+        "blocks": [
+          {
+            "list": [
+              "Neue illustrierte Kategorie-Tabs.",
+              "Vollständige Vorschauen der Hintergründe.",
+              "Hörproben für die Musikstücke.",
+              "Einfacheres Stöbern und Anpassen."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Erfolge und Sammlungen",
+        "blocks": [
+          {
+            "list": [
+              "Zwei neue Sammeltrophäen für Hintergründe und Musik.",
+              "Komplett neu gestaltete Grafiken für alle 27 Trophäen.",
+              "Für vier Accessoire-Sammelziele ist jeweils ein Gegenstand weniger nötig."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Leistung und Verbesserungen",
+        "blocks": [
+          {
+            "list": [
+              "Kleinerer Android-Download.",
+              "Zuverlässigeres Speichern und Wiederherstellen von Spielständen.",
+              "Fehler beim Unterbrechen der Startanimation behoben."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Veröffentlichungsdatum",
+    "intro": [
+      "Neue Welten. Neue Musik. Neue Outfits. Und eine weitere Plattform.",
+      "Das Update bringt mehr Möglichkeiten zur Anpassung, interaktive Kulissen, Sammelbelohnungen und einen wichtigen Meilenstein für Numblop – den Start auf iOS."
+    ],
+    "outro": [
+      "Mehr Welten zu entdecken. Mehr Belohnungen zu sammeln. Mehr Möglichkeiten zu spielen.",
+      "Mit Numblop bleibt das Einmaleinstraining spielerisch, motivierend und zugänglich – ohne Werbung.",
+      "Bis zum {date}!",
+      "Danke, dass du Numblop spielst und unterstützt!"
+    ]
+  },
+  "es": {
+    "slug": "actualizacion-mas-alla-de-las-islas",
+    "title": "Actualización Más allá de las islas",
+    "platform": "Numblop llega a iOS el {date}. Juega en Android desde Google Play, en el navegador o, desde el lanzamiento, en iOS desde la App Store.",
+    "summary": "El juego de multiplicar sin anuncios incorpora cuatro fondos, cuatro pistas musicales, escenarios interactivos y la colección Grumpy.",
+    "sections": [
+      {
+        "heading": "Nueva plataforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop llega a iOS el {date}."
+          },
+          {
+            "p": "Con la llegada a iOS, Numblop estará disponible en tres plataformas."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Navegador web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nuevos fondos y música",
+        "blocks": [
+          {
+            "p": "Personaliza tu partida con cuatro temas desbloqueables."
+          },
+          {
+            "list": [
+              "Bosque",
+              "Mar",
+              "Espacio",
+              "Invierno"
+            ]
+          },
+          {
+            "p": "Prueba los cuatro fondos y las cuatro pistas antes de desbloquearlos y luego combínalos a tu gusto. Todos los temas funcionan sin conexión."
+          }
+        ]
+      },
+      {
+        "heading": "Nueva colección de accesorios – Grumpy",
+        "blocks": [
+          {
+            "p": "Dale a Numblop un aspecto travieso con cuatro accesorios nuevos."
+          },
+          {
+            "list": [
+              "Sombrero Grumpy",
+              "Gafas Grumpy",
+              "Collar Grumpy",
+              "Zapatos Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Escenarios interactivos",
+        "blocks": [
+          {
+            "list": [
+              "Toca o mantén pulsado el escenario para activar efectos de partículas temáticos.",
+              "Descubre efectos visuales únicos en cada entorno."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tienda de atuendos renovada",
+        "blocks": [
+          {
+            "list": [
+              "Nuevas pestañas ilustradas para las categorías.",
+              "Vistas previas completas de los fondos.",
+              "Muestras de música que se pueden escuchar.",
+              "Navegación y personalización más sencillas."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Logros y colecciones",
+        "blocks": [
+          {
+            "list": [
+              "Dos nuevos trofeos de colección por los fondos y la música.",
+              "Ilustraciones completamente renovadas para los 27 trofeos.",
+              "Cuatro objetivos de colección de accesorios requieren un objeto menos."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rendimiento y mejoras de uso",
+        "blocks": [
+          {
+            "list": [
+              "Menor tamaño de descarga en Android.",
+              "Guardado y recuperación de partidas más fiables.",
+              "Corregido un fallo al interrumpir la animación inicial."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Fecha de lanzamiento",
+    "intro": [
+      "Nuevos mundos. Nueva música. Nuevos atuendos. Y una plataforma más.",
+      "La actualización añade opciones de personalización, escenarios interactivos, recompensas coleccionables y un hito importante para Numblop – su llegada a iOS."
+    ],
+    "outro": [
+      "Más mundos por explorar. Más recompensas por conseguir. Más formas de jugar.",
+      "Numblop sigue haciendo que practicar la multiplicación sea divertido, gratificante y accesible, sin anuncios.",
+      "¡Nos vemos el {date}!",
+      "¡Gracias por jugar a Numblop y apoyarlo!"
+    ]
+  },
+  "fi": {
+    "slug": "saarten-tuolla-puolen-paivitys",
+    "title": "Saarten tuolla puolen -päivitys",
+    "platform": "Numblop julkaistaan iOS:lle {date}. Pelaa Androidilla Google Playn kautta, selaimessa tai julkaisupäivästä alkaen iOS:llä App Storen kautta.",
+    "summary": "Mainokseton kertotaulupeli saa neljä taustaa, neljä musiikkikappaletta, vuorovaikutteiset maisemat ja Grumpy-asustekokoelman.",
+    "sections": [
+      {
+        "heading": "Uusi alusta – iOS",
+        "blocks": [
+          {
+            "p": "Numblop julkaistaan iOS:lle {date}."
+          },
+          {
+            "p": "iOS-julkaisun myötä Numblop on saatavilla kolmella alustalla."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Verkkoselain"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Uudet taustat ja musiikki",
+        "blocks": [
+          {
+            "p": "Muokkaa peliä neljällä avattavalla teemalla."
+          },
+          {
+            "list": [
+              "Metsä",
+              "Meri",
+              "Avaruus",
+              "Talvi"
+            ]
+          },
+          {
+            "p": "Katso neljän taustan esikatselut ja kuuntele neljä kappaletta ennen niiden avaamista. Yhdistele niitä sitten vapaasti. Kaikki teemat toimivat ilman verkkoyhteyttä."
+          }
+        ]
+      },
+      {
+        "heading": "Uusi asustekokoelma – Grumpy",
+        "blocks": [
+          {
+            "p": "Anna Numblopille veikeä ilme neljällä uudella asusteella."
+          },
+          {
+            "list": [
+              "Grumpy-hattu",
+              "Grumpy-silmälasit",
+              "Grumpy-kaulakoru",
+              "Grumpy-kengät"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Vuorovaikutteiset maisemat",
+        "blocks": [
+          {
+            "list": [
+              "Napauta maisemaa tai pidä sitä painettuna käynnistääksesi teemaan sopivat hiukkastehosteet.",
+              "Löydä jokaisen maiseman omat visuaaliset tehosteet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Uudistettu asustekauppa",
+        "blocks": [
+          {
+            "list": [
+              "Uudet kuvitetut kategoriavälilehdet.",
+              "Koko taustan esikatselut.",
+              "Kuunneltavat musiikkinäytteet.",
+              "Sujuvampi selailu ja pelin muokkaus."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Saavutukset ja kokoelmat",
+        "blocks": [
+          {
+            "list": [
+              "Kaksi uutta keräilypokaalia taustoista ja musiikista.",
+              "Kokonaan uudistettu kuvitus kaikille 27 pokaalille.",
+              "Neljään asustetavoitteeseen tarvitaan yksi esine vähemmän."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Suorituskyky ja käytettävyys",
+        "blocks": [
+          {
+            "list": [
+              "Pienempi latauskoko Androidilla.",
+              "Luotettavampi tallennus ja tallennusten palautus.",
+              "Korjattu virhe, joka ilmeni aloitusanimaatiota keskeytettäessä."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Julkaisupäivä",
+    "intro": [
+      "Uusia maailmoja. Uutta musiikkia. Uusia asusteita. Ja uusi alusta.",
+      "Päivitys tuo lisää muokkausmahdollisuuksia, vuorovaikutteisia maisemia, kerättäviä palkintoja ja Numblopille tärkeän virstanpylvään – iOS-julkaisun."
+    ],
+    "outro": [
+      "Lisää maailmoja tutkittavaksi. Lisää palkintoja kerättäväksi. Lisää tapoja pelata.",
+      "Numblop tekee kertotaulujen harjoittelusta hauskaa, palkitsevaa ja helposti lähestyttävää ilman mainoksia.",
+      "Nähdään {date}!",
+      "Kiitos, että pelaat ja tuet Numblopia!"
+    ]
+  },
+  "fr": {
+    "slug": "mise-a-jour-au-dela-des-iles",
+    "title": "Mise à jour Au-delà des îles",
+    "platform": "Numblop sort sur iOS le {date}. Jouez sur Android via Google Play, dans un navigateur web ou, dès la sortie, sur iOS via l’App Store.",
+    "summary": "Le jeu de multiplication sans publicité ajoute quatre décors, quatre morceaux, des environnements interactifs et la collection Grumpy.",
+    "sections": [
+      {
+        "heading": "Nouvelle plateforme – iOS",
+        "blocks": [
+          {
+            "p": "Numblop sort sur iOS le {date}."
+          },
+          {
+            "p": "Avec l’arrivée sur iOS, Numblop sera disponible sur trois plateformes."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Navigateur web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nouveaux décors et musiques",
+        "blocks": [
+          {
+            "p": "Personnalisez votre partie avec quatre thèmes à débloquer."
+          },
+          {
+            "list": [
+              "Forêt",
+              "Mer",
+              "Espace",
+              "Hiver"
+            ]
+          },
+          {
+            "p": "Découvrez les quatre décors et écoutez les quatre morceaux avant de les débloquer, puis combinez-les comme vous le souhaitez. Tous les thèmes fonctionnent hors ligne."
+          }
+        ]
+      },
+      {
+        "heading": "Nouvelle collection d’accessoires – Grumpy",
+        "blocks": [
+          {
+            "p": "Donnez à Numblop un air malicieux avec quatre nouveaux accessoires."
+          },
+          {
+            "list": [
+              "Chapeau Grumpy",
+              "Lunettes Grumpy",
+              "Collier Grumpy",
+              "Chaussures Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Environnements interactifs",
+        "blocks": [
+          {
+            "list": [
+              "Touchez le décor ou maintenez le doigt dessus pour déclencher des effets de particules thématiques.",
+              "Découvrez les effets visuels propres à chaque environnement."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Boutique de tenues repensée",
+        "blocks": [
+          {
+            "list": [
+              "Nouveaux onglets de catégories illustrés.",
+              "Aperçus complets des décors.",
+              "Extraits musicaux à écouter.",
+              "Navigation et personnalisation simplifiées."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Succès et collections",
+        "blocks": [
+          {
+            "list": [
+              "Deux nouveaux trophées de collection pour les décors et les musiques.",
+              "Illustrations entièrement repensées pour les 27 trophées.",
+              "Quatre objectifs de collection d’accessoires demandent un objet de moins."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Performances et confort de jeu",
+        "blocks": [
+          {
+            "list": [
+              "Téléchargement plus léger sur Android.",
+              "Sauvegardes et récupération plus fiables.",
+              "Correction d’un problème lors de l’interruption de l’animation d’ouverture."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Date de sortie",
+    "intro": [
+      "De nouveaux mondes. De nouvelles musiques. De nouvelles tenues. Et une nouvelle plateforme.",
+      "Cette mise à jour apporte de nouvelles options de personnalisation, des environnements interactifs, des récompenses à collectionner et une étape importante pour Numblop – son arrivée sur iOS."
+    ],
+    "outro": [
+      "Plus de mondes à explorer. Plus de récompenses à collectionner. Plus de façons de jouer.",
+      "Numblop continue de rendre l’entraînement aux tables de multiplication ludique, gratifiant et accessible, sans publicité.",
+      "Rendez-vous le {date} !",
+      "Merci de jouer à Numblop et de le soutenir !"
+    ]
+  },
+  "nb": {
+    "slug": "oppdatering-bortenfor-oyene",
+    "title": "Oppdateringen Bortenfor øyene",
+    "platform": "Numblop kommer til iOS {date}. Spill på Android via Google Play, i nettleseren eller på iOS via App Store fra lanseringsdagen.",
+    "summary": "Det reklamefrie gangetabellspillet får fire bakgrunner, fire musikkspor, interaktive omgivelser og Grumpy-kolleksjonen.",
+    "sections": [
+      {
+        "heading": "Ny plattform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop kommer til iOS {date}."
+          },
+          {
+            "p": "Med iOS-lanseringen blir Numblop tilgjengelig på tre plattformer."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Nettleser"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nye bakgrunner og ny musikk",
+        "blocks": [
+          {
+            "p": "Tilpass spillet med fire temaer du kan låse opp."
+          },
+          {
+            "list": [
+              "Skog",
+              "Hav",
+              "Verdensrom",
+              "Vinter"
+            ]
+          },
+          {
+            "p": "Se de fire bakgrunnene og lytt til de fire sporene før du låser dem opp. Kombiner dem slik du vil. Alle temaene fungerer uten nett."
+          }
+        ]
+      },
+      {
+        "heading": "Ny tilbehørskolleksjon – Grumpy",
+        "blocks": [
+          {
+            "p": "Gi Numblop en rampete stil med fire nye tilbehør."
+          },
+          {
+            "list": [
+              "Grumpy-hatt",
+              "Grumpy-briller",
+              "Grumpy-halskjede",
+              "Grumpy-sko"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktive omgivelser",
+        "blocks": [
+          {
+            "list": [
+              "Trykk på omgivelsene eller hold fingeren inne for å utløse partikkeffekter som passer til temaet.",
+              "Oppdag de unike visuelle effektene i hvert miljø."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ny utforming av antrekksbutikken",
+        "blocks": [
+          {
+            "list": [
+              "Nye illustrerte kategorifaner.",
+              "Full forhåndsvisning av bakgrunner.",
+              "Musikkprøver du kan spille av.",
+              "Enklere å bla og tilpasse spillet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestasjoner og samlinger",
+        "blocks": [
+          {
+            "list": [
+              "To nye samlertrofeer for bakgrunner og musikk.",
+              "Helt ny grafikk for alle 27 trofeer.",
+              "Fire samlemål for tilbehør krever én gjenstand mindre."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ytelse og brukervennlighet",
+        "blocks": [
+          {
+            "list": [
+              "Mindre nedlasting på Android.",
+              "Mer pålitelig lagring og gjenoppretting av lagrede spill.",
+              "Rettet en feil ved avbrudd av åpningsanimasjonen."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Utgivelsesdato",
+    "intro": [
+      "Nye verdener. Ny musikk. Nye antrekk. Og en ny plattform.",
+      "Oppdateringen gir deg flere tilpasningsvalg, interaktive omgivelser, belønninger å samle på og en viktig milepæl for Numblop – lanseringen på iOS."
+    ],
+    "outro": [
+      "Flere verdener å utforske. Flere belønninger å samle. Flere måter å spille på.",
+      "Numblop fortsetter å gjøre gangetabelltrening morsom, givende og tilgjengelig, uten reklame.",
+      "Vi ses {date}!",
+      "Takk for at du spiller og støtter Numblop!"
+    ]
+  },
+  "pl": {
+    "slug": "aktualizacja-poza-wyspami",
+    "title": "Aktualizacja Poza wyspami",
+    "platform": "Numblop pojawi się na iOS {date}. Zagraj na Androidzie przez Google Play, w przeglądarce lub od dnia premiery na iOS przez App Store.",
+    "summary": "Gra do nauki tabliczki mnożenia bez reklam zyskuje cztery tła, cztery utwory, interaktywne otoczenie i kolekcję Grumpy.",
+    "sections": [
+      {
+        "heading": "Nowa platforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop pojawi się na iOS {date}."
+          },
+          {
+            "p": "Po premierze na iOS Numblop będzie dostępny na trzech platformach."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Przeglądarka internetowa"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nowe tła i muzyka",
+        "blocks": [
+          {
+            "p": "Dostosuj grę dzięki czterem motywom do odblokowania."
+          },
+          {
+            "list": [
+              "Las",
+              "Morze",
+              "Kosmos",
+              "Zima"
+            ]
+          },
+          {
+            "p": "Obejrzyj cztery tła i odsłuchaj cztery utwory przed odblokowaniem, a potem dowolnie je łącz. Wszystkie motywy działają offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nowa kolekcja akcesoriów – Grumpy",
+        "blocks": [
+          {
+            "p": "Nadaj Numblopowi figlarny wygląd dzięki czterem nowym akcesoriom."
+          },
+          {
+            "list": [
+              "Kapelusz Grumpy",
+              "Okulary Grumpy",
+              "Naszyjnik Grumpy",
+              "Buty Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktywne otoczenie",
+        "blocks": [
+          {
+            "list": [
+              "Stuknij w scenerię lub przytrzymaj na niej palec, aby uruchomić tematyczne efekty cząsteczkowe.",
+              "Odkryj wyjątkowe efekty wizualne każdego otoczenia."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Odnowiony sklep ze strojami",
+        "blocks": [
+          {
+            "list": [
+              "Nowe ilustrowane zakładki kategorii.",
+              "Pełne podglądy teł.",
+              "Próbki muzyczne do odsłuchania.",
+              "Wygodniejsze przeglądanie sklepu i personalizacja gry."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Osiągnięcia i kolekcje",
+        "blocks": [
+          {
+            "list": [
+              "Dwa nowe trofea za kolekcje teł i muzyki.",
+              "Całkowicie nowa grafika wszystkich 27 trofeów.",
+              "Cztery cele kolekcjonowania akcesoriów wymagają o jeden przedmiot mniej."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Wydajność i wygoda gry",
+        "blocks": [
+          {
+            "list": [
+              "Mniejszy plik do pobrania na Androida.",
+              "Pewniejsze zapisywanie i odzyskiwanie postępów.",
+              "Naprawiony błąd przy przerywaniu animacji startowej."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Data premiery",
+    "intro": [
+      "Nowe światy. Nowa muzyka. Nowe stroje. I jeszcze jedna platforma.",
+      "Aktualizacja dodaje opcje personalizacji, interaktywne otoczenie, nagrody do zebrania i ważny krok dla Numblop – premierę na iOS."
+    ],
+    "outro": [
+      "Więcej światów do odkrycia. Więcej nagród do zebrania. Więcej sposobów na grę.",
+      "Numblop nadal pomaga ćwiczyć tabliczkę mnożenia w przystępny, przyjemny sposób i bez reklam.",
+      "Do zobaczenia {date}!",
+      "Dziękujemy, że grasz w Numblop i go wspierasz!"
+    ]
+  },
+  "sv": {
+    "slug": "uppdatering-bortom-oarna",
+    "title": "Uppdateringen Bortom öarna",
+    "platform": "Numblop släpps för iOS den {date}. Spela på Android via Google Play, i webbläsaren eller på iOS via App Store från lanseringsdagen.",
+    "summary": "Det reklamfria multiplikationsspelet får fyra bakgrunder, fyra musikspår, interaktiva miljöer och Grumpy-kollektionen.",
+    "sections": [
+      {
+        "heading": "Ny plattform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop släpps för iOS den {date}."
+          },
+          {
+            "p": "Med iOS-lanseringen blir Numblop tillgängligt på tre plattformar."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webbläsare"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nya bakgrunder och ny musik",
+        "blocks": [
+          {
+            "p": "Anpassa spelet med fyra teman som går att låsa upp."
+          },
+          {
+            "list": [
+              "Skog",
+              "Hav",
+              "Rymd",
+              "Vinter"
+            ]
+          },
+          {
+            "p": "Förhandsvisa de fyra bakgrunderna och lyssna på de fyra musikspåren innan du låser upp dem. Kombinera dem sedan fritt. Alla teman fungerar offline."
+          }
+        ]
+      },
+      {
+        "heading": "Ny accessoarkollektion – Grumpy",
+        "blocks": [
+          {
+            "p": "Ge Numblop en busig stil med fyra nya accessoarer."
+          },
+          {
+            "list": [
+              "Grumpy-hatt",
+              "Grumpy-glasögon",
+              "Grumpy-halsband",
+              "Grumpy-skor"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktiva miljöer",
+        "blocks": [
+          {
+            "list": [
+              "Tryck på miljön eller håll fingret på den för att aktivera tematiska partikeleffekter.",
+              "Upptäck varje miljös unika visuella effekter."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Omgjord klädbutik",
+        "blocks": [
+          {
+            "list": [
+              "Nya illustrerade kategoriflikar.",
+              "Fullständig förhandsvisning av bakgrunderna.",
+              "Musikprov att lyssna på.",
+              "Enklare att bläddra och anpassa."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestationer och samlingar",
+        "blocks": [
+          {
+            "list": [
+              "Två nya samlartroféer för bakgrunder och musik.",
+              "Helt ny grafik för alla 27 troféer.",
+              "Fyra samlarmål för accessoarer kräver ett föremål mindre."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestanda och spelupplevelse",
+        "blocks": [
+          {
+            "list": [
+              "Mindre nedladdningsstorlek för Android.",
+              "Pålitligare sparning och återställning av sparade spel.",
+              "Rättade ett fel när öppningsanimationen avbröts."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Utgivningsdatum",
+    "intro": [
+      "Nya världar. Ny musik. Nya kläder. Och en ny plattform.",
+      "Uppdateringen ger fler anpassningsalternativ, interaktiva miljöer, belöningar att samla och en viktig milstolpe för Numblop – lanseringen på iOS."
+    ],
+    "outro": [
+      "Fler världar att utforska. Fler belöningar att samla. Fler sätt att spela.",
+      "Numblop fortsätter att göra multiplikationsträningen rolig, givande och tillgänglig, utan reklam.",
+      "Vi ses den {date}!",
+      "Tack för att du spelar och stöttar Numblop!"
+    ]
+  },
+  "pt-BR": {
+    "slug": "atualizacao-alem-das-ilhas",
+    "title": "Atualização Além das Ilhas",
+    "platform": "Numblop chega ao iOS em {date}. Jogue no Android pelo Google Play, no navegador ou, a partir do lançamento, no iOS pela App Store.",
+    "summary": "O jogo de tabuada sem anúncios ganha quatro cenários, quatro faixas musicais, ambientes interativos e a coleção Grumpy.",
+    "sections": [
+      {
+        "heading": "Nova plataforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop chega ao iOS em {date}."
+          },
+          {
+            "p": "Com a chegada ao iOS, Numblop estará disponível em três plataformas."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Navegador web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Novos cenários e músicas",
+        "blocks": [
+          {
+            "p": "Personalize o jogo com quatro temas desbloqueáveis."
+          },
+          {
+            "list": [
+              "Floresta",
+              "Mar",
+              "Espaço",
+              "Inverno"
+            ]
+          },
+          {
+            "p": "Veja os quatro cenários e ouça as quatro faixas antes de desbloqueá-los e depois combine tudo como quiser. Todos os temas funcionam offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nova coleção de acessórios – Grumpy",
+        "blocks": [
+          {
+            "p": "Dê um visual travesso ao Numblop com quatro acessórios novos."
+          },
+          {
+            "list": [
+              "Chapéu Grumpy",
+              "Óculos Grumpy",
+              "Colar Grumpy",
+              "Sapatos Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cenários interativos",
+        "blocks": [
+          {
+            "list": [
+              "Toque ou mantenha o dedo no cenário para ativar efeitos de partículas temáticos.",
+              "Descubra os efeitos visuais exclusivos de cada cenário."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Loja de trajes renovada",
+        "blocks": [
+          {
+            "list": [
+              "Novas abas de categoria ilustradas.",
+              "Prévias completas dos cenários.",
+              "Prévias de música que você pode ouvir.",
+              "Navegação e personalização mais fáceis."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Conquistas e coleções",
+        "blocks": [
+          {
+            "list": [
+              "Dois novos troféus de coleção por cenários e músicas.",
+              "Arte totalmente nova para os 27 troféus.",
+              "Quatro metas de coleção de acessórios exigem um item a menos."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Desempenho e melhorias de uso",
+        "blocks": [
+          {
+            "list": [
+              "Download menor no Android.",
+              "Salvamento e recuperação de progresso mais confiáveis.",
+              "Corrigimos uma falha ao interromper a animação de abertura."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Data de lançamento",
+    "intro": [
+      "Novos mundos. Novas músicas. Novos trajes. E uma nova plataforma.",
+      "A atualização traz mais opções de personalização, cenários interativos, recompensas colecionáveis e um marco importante para Numblop – a chegada ao iOS."
+    ],
+    "outro": [
+      "Mais mundos para explorar. Mais recompensas para colecionar. Mais jeitos de jogar.",
+      "Numblop continua tornando a prática da tabuada divertida, gratificante e acessível, sem anúncios.",
+      "Até {date}!",
+      "Obrigado por jogar e apoiar Numblop!"
+    ]
+  },
+  "pt-PT": {
+    "slug": "atualizacao-para-la-das-ilhas",
+    "title": "Atualização Para Lá das Ilhas",
+    "platform": "O Numblop chega ao iOS a {date}. Joga no Android através do Google Play, no navegador ou, a partir do lançamento, no iOS através da App Store.",
+    "summary": "O jogo da tabuada sem anúncios ganha quatro fundos, quatro faixas musicais, ambientes interativos e a coleção Grumpy.",
+    "sections": [
+      {
+        "heading": "Nova plataforma – iOS",
+        "blocks": [
+          {
+            "p": "O Numblop chega ao iOS a {date}."
+          },
+          {
+            "p": "Com a chegada ao iOS, o Numblop estará disponível em três plataformas."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Navegador Web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Novos fundos e músicas",
+        "blocks": [
+          {
+            "p": "Personaliza o jogo com quatro temas desbloqueáveis."
+          },
+          {
+            "list": [
+              "Floresta",
+              "Mar",
+              "Espaço",
+              "Inverno"
+            ]
+          },
+          {
+            "p": "Vê os quatro fundos e ouve as quatro faixas antes de os desbloqueares. Depois, combina-os como quiseres. Todos os temas funcionam offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nova coleção de acessórios – Grumpy",
+        "blocks": [
+          {
+            "p": "Dá ao Numblop um ar traquinas com quatro acessórios novos."
+          },
+          {
+            "list": [
+              "Chapéu Grumpy",
+              "Óculos Grumpy",
+              "Colar Grumpy",
+              "Sapatos Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cenários interativos",
+        "blocks": [
+          {
+            "list": [
+              "Toca ou mantém o dedo no cenário para ativar efeitos de partículas temáticos.",
+              "Descobre os efeitos visuais únicos de cada cenário."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Loja de trajes renovada",
+        "blocks": [
+          {
+            "list": [
+              "Novos separadores de categorias ilustrados.",
+              "Pré-visualizações completas dos fundos.",
+              "Excertos musicais para ouvir.",
+              "Navegação e personalização mais simples."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Conquistas e coleções",
+        "blocks": [
+          {
+            "list": [
+              "Dois novos troféus de coleção para fundos e música.",
+              "Ilustrações totalmente renovadas para os 27 troféus.",
+              "Quatro objetivos de coleção de acessórios exigem menos um item."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Desempenho e melhorias da experiência",
+        "blocks": [
+          {
+            "list": [
+              "Transferência mais pequena no Android.",
+              "Gravação e recuperação do progresso mais fiáveis.",
+              "Correção de uma falha ao interromper a animação inicial."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Data de lançamento",
+    "intro": [
+      "Novos mundos. Novas músicas. Novos trajes. E uma nova plataforma.",
+      "A atualização traz mais opções de personalização, cenários interativos, recompensas para colecionar e um marco importante para o Numblop – a chegada ao iOS."
+    ],
+    "outro": [
+      "Mais mundos para explorar. Mais recompensas para colecionar. Mais formas de jogar.",
+      "O Numblop continua a tornar a prática da tabuada divertida, gratificante e acessível, sem anúncios.",
+      "Até {date}!",
+      "Obrigado por jogares e apoiares o Numblop!"
+    ]
+  },
+  "it": {
+    "slug": "aggiornamento-oltre-le-isole",
+    "title": "Aggiornamento Oltre le isole",
+    "platform": "Numblop arriva su iOS il {date}. Gioca su Android tramite Google Play, nel browser o, dal giorno del lancio, su iOS tramite App Store.",
+    "summary": "Il gioco di tabelline senza pubblicità si arricchisce di quattro sfondi, quattro brani, ambienti interattivi e della collezione Grumpy.",
+    "sections": [
+      {
+        "heading": "Nuova piattaforma – iOS",
+        "blocks": [
+          {
+            "p": "Numblop arriva su iOS il {date}."
+          },
+          {
+            "p": "Con l’arrivo su iOS, Numblop sarà disponibile su tre piattaforme."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Browser web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nuovi sfondi e musica",
+        "blocks": [
+          {
+            "p": "Personalizza il gioco con quattro temi da sbloccare."
+          },
+          {
+            "list": [
+              "Foresta",
+              "Mare",
+              "Spazio",
+              "Inverno"
+            ]
+          },
+          {
+            "p": "Guarda in anteprima i quattro sfondi e ascolta i quattro brani prima di sbloccarli, poi abbinali come preferisci. Tutti i temi funzionano offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nuova collezione di accessori – Grumpy",
+        "blocks": [
+          {
+            "p": "Dai a Numblop un’aria birichina con quattro nuovi accessori."
+          },
+          {
+            "list": [
+              "Cappello Grumpy",
+              "Occhiali Grumpy",
+              "Collana Grumpy",
+              "Scarpe Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ambienti interattivi",
+        "blocks": [
+          {
+            "list": [
+              "Tocca o tieni premuto lo scenario per attivare gli effetti particellari del tema.",
+              "Scopri gli effetti visivi unici di ogni ambiente."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Negozio di accessori rinnovato",
+        "blocks": [
+          {
+            "list": [
+              "Nuove schede di categoria illustrate.",
+              "Anteprime complete degli sfondi.",
+              "Campioni musicali da ascoltare.",
+              "Navigazione e personalizzazione più semplici."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Obiettivi e collezioni",
+        "blocks": [
+          {
+            "list": [
+              "Due nuovi trofei per le collezioni di sfondi e musica.",
+              "Grafica completamente rinnovata per tutti i 27 trofei.",
+              "Quattro obiettivi della collezione di accessori richiedono un oggetto in meno."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestazioni e miglioramenti",
+        "blocks": [
+          {
+            "list": [
+              "Download più leggero su Android.",
+              "Salvataggi e recupero dei progressi più affidabili.",
+              "Risolto un problema quando si interrompeva l’animazione iniziale."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Data di uscita",
+    "intro": [
+      "Nuovi mondi. Nuova musica. Nuovi accessori. E una nuova piattaforma.",
+      "L’aggiornamento aggiunge opzioni di personalizzazione, ambienti interattivi, ricompense da collezionare e un traguardo importante per Numblop – l’arrivo su iOS."
+    ],
+    "outro": [
+      "Più mondi da esplorare. Più ricompense da collezionare. Più modi di giocare.",
+      "Numblop continua a rendere la pratica delle tabelline divertente, gratificante e accessibile, senza pubblicità.",
+      "Ci vediamo il {date}!",
+      "Grazie per giocare a Numblop e sostenerlo!"
+    ]
+  },
+  "da": {
+    "slug": "opdatering-hinsides-oeerne",
+    "title": "Opdateringen Hinsides øerne",
+    "platform": "Numblop udkommer til iOS den {date}. Spil på Android via Google Play, i en webbrowser eller på iOS via App Store fra udgivelsesdagen.",
+    "summary": "Det reklamefri gangetabelspil får fire baggrunde, fire musiknumre, interaktive omgivelser og Grumpy-kollektionen.",
+    "sections": [
+      {
+        "heading": "Ny platform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop udkommer til iOS den {date}."
+          },
+          {
+            "p": "Med iOS-udgivelsen bliver Numblop tilgængelig på tre platforme."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webbrowser"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nye baggrunde og ny musik",
+        "blocks": [
+          {
+            "p": "Tilpas spillet med fire temaer, du kan låse op for."
+          },
+          {
+            "list": [
+              "Skov",
+              "Hav",
+              "Rummet",
+              "Vinter"
+            ]
+          },
+          {
+            "p": "Se de fire baggrunde, og lyt til de fire numre, før du låser dem op. Kombinér dem, som du vil. Alle temaer virker offline."
+          }
+        ]
+      },
+      {
+        "heading": "Ny tilbehørskollektion – Grumpy",
+        "blocks": [
+          {
+            "p": "Giv Numblop et drilsk udseende med fire nye stykker tilbehør."
+          },
+          {
+            "list": [
+              "Grumpy-hat",
+              "Grumpy-briller",
+              "Grumpy-halskæde",
+              "Grumpy-sko"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktive omgivelser",
+        "blocks": [
+          {
+            "list": [
+              "Tryk på omgivelserne, eller hold fingeren nede for at aktivere temaets partikeleffekter.",
+              "Opdag de særlige visuelle effekter i hvert miljø."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nyt design til tøjbutikken",
+        "blocks": [
+          {
+            "list": [
+              "Nye illustrerede kategorifaner.",
+              "Komplette forhåndsvisninger af baggrunde.",
+              "Musikprøver, du kan lytte til.",
+              "Nemmere at bladre og tilpasse spillet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Præstationer og samlinger",
+        "blocks": [
+          {
+            "list": [
+              "To nye samlertrofæer for baggrunde og musik.",
+              "Helt ny grafik til alle 27 trofæer.",
+              "Fire tilbehørsmål kræver én genstand mindre."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ydeevne og brugervenlighed",
+        "blocks": [
+          {
+            "list": [
+              "Mindre download på Android.",
+              "Mere pålidelig lagring og gendannelse af spil.",
+              "Rettet en fejl ved afbrydelse af åbningsanimationen."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Udgivelsesdato",
+    "intro": [
+      "Nye verdener. Ny musik. Nyt tøj. Og en ny platform.",
+      "Opdateringen giver flere tilpasningsmuligheder, interaktive omgivelser, belønninger at samle på og en vigtig milepæl for Numblop – udgivelsen på iOS."
+    ],
+    "outro": [
+      "Flere verdener at udforske. Flere belønninger at samle. Flere måder at spille på.",
+      "Numblop gør fortsat træning af gangetabeller sjov, givende og tilgængelig, uden reklamer.",
+      "Vi ses den {date}!",
+      "Tak, fordi du spiller og støtter Numblop!"
+    ]
+  },
+  "nl": {
+    "slug": "update-voorbij-de-eilanden",
+    "title": "Update Voorbij de eilanden",
+    "platform": "Numblop verschijnt op {date} voor iOS. Speel op Android via Google Play, in de browser of vanaf de lanceringsdag op iOS via de App Store.",
+    "summary": "Het reclamevrije tafelspel krijgt vier achtergronden, vier muzieknummers, interactieve omgevingen en de Grumpy-collectie.",
+    "sections": [
+      {
+        "heading": "Nieuw platform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop verschijnt op {date} voor iOS."
+          },
+          {
+            "p": "Met de komst van iOS is Numblop op drie platforms beschikbaar."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webbrowser"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Nieuwe achtergronden en muziek",
+        "blocks": [
+          {
+            "p": "Pas je spel aan met vier thema’s die je kunt ontgrendelen."
+          },
+          {
+            "list": [
+              "Bos",
+              "Zee",
+              "Ruimte",
+              "Winter"
+            ]
+          },
+          {
+            "p": "Bekijk de vier achtergronden en beluister de vier muzieknummers vóór je ze ontgrendelt. Combineer ze daarna naar wens. Alle thema’s werken offline."
+          }
+        ]
+      },
+      {
+        "heading": "Nieuwe accessoirecollectie – Grumpy",
+        "blocks": [
+          {
+            "p": "Geef Numblop een ondeugende uitstraling met vier nieuwe accessoires."
+          },
+          {
+            "list": [
+              "Grumpy-hoed",
+              "Grumpy-bril",
+              "Grumpy-ketting",
+              "Grumpy-schoenen"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interactieve omgevingen",
+        "blocks": [
+          {
+            "list": [
+              "Tik op de omgeving of houd je vinger erop om de deeltjeseffecten van het thema te activeren.",
+              "Ontdek de eigen visuele effecten van elke omgeving."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Vernieuwde outfitwinkel",
+        "blocks": [
+          {
+            "list": [
+              "Nieuwe geïllustreerde categorietabbladen.",
+              "Volledige voorbeelden van achtergronden.",
+              "Muziekfragmenten die je kunt beluisteren.",
+              "Makkelijker bladeren en aanpassen."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestaties en collecties",
+        "blocks": [
+          {
+            "list": [
+              "Twee nieuwe verzameltrofeeën voor achtergronden en muziek.",
+              "Een volledig nieuw ontwerp voor alle 27 trofeeën.",
+              "Vier accessoiredoelen vereisen één voorwerp minder."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prestaties en gebruiksgemak",
+        "blocks": [
+          {
+            "list": [
+              "Kleinere download op Android.",
+              "Betrouwbaarder opslaan en herstellen van voortgang.",
+              "Een fout bij het onderbreken van de openingsanimatie is opgelost."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Releasedatum",
+    "intro": [
+      "Nieuwe werelden. Nieuwe muziek. Nieuwe outfits. En een nieuw platform.",
+      "De update brengt meer mogelijkheden om je spel aan te passen, interactieve omgevingen, verzamelbeloningen en een mijlpaal voor Numblop – de lancering op iOS."
+    ],
+    "outro": [
+      "Meer werelden om te ontdekken. Meer beloningen om te verzamelen. Meer manieren om te spelen.",
+      "Numblop blijft het oefenen van de tafels leuk, lonend en toegankelijk maken, zonder reclame.",
+      "Tot {date}!",
+      "Bedankt dat je Numblop speelt en steunt!"
+    ]
+  },
+  "ja": {
+    "slug": "beyond-the-islands-update",
+    "title": "島のその先へアップデート",
+    "platform": "NumblopのiOS版は{date}に配信開始です。AndroidではGoogle Playから、ウェブではブラウザーから、iOSでは配信開始日からApp Storeを通じて遊べます。",
+    "summary": "広告なしの九九練習ゲームに、背景4種類、音楽4曲、タッチに反応する風景、Grumpyコレクションが加わります。",
+    "sections": [
+      {
+        "heading": "新しいプラットフォーム – iOS",
+        "blocks": [
+          {
+            "p": "NumblopのiOS版は{date}に配信開始です。"
+          },
+          {
+            "p": "iOS版の登場により、Numblopは3つのプラットフォームで遊べるようになります。"
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "ウェブブラウザー"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "新しい背景と音楽",
+        "blocks": [
+          {
+            "p": "4つのテーマを解放して、ゲームを自分好みにカスタマイズしましょう。"
+          },
+          {
+            "list": [
+              "森",
+              "海",
+              "宇宙",
+              "冬"
+            ]
+          },
+          {
+            "p": "背景4種類と音楽4曲は解放前にプレビューや試聴ができ、解放後は自由に組み合わせられます。すべてのテーマがオフラインで使えます。"
+          }
+        ]
+      },
+      {
+        "heading": "新しい着せ替えコレクション – Grumpy",
+        "blocks": [
+          {
+            "p": "4つの新しいアイテムでNumblopをいたずらっぽい見た目に着せ替えましょう。"
+          },
+          {
+            "list": [
+              "Grumpyの帽子",
+              "Grumpyのメガネ",
+              "Grumpyのネックレス",
+              "Grumpyの靴"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "タッチで変化する風景",
+        "blocks": [
+          {
+            "list": [
+              "風景をタップまたは長押しすると、テーマに合わせたパーティクル効果が現れます。",
+              "環境ごとに異なる視覚効果を見つけましょう。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "リニューアルした着せ替えショップ",
+        "blocks": [
+          {
+            "list": [
+              "イラスト付きの新しいカテゴリタブ。",
+              "背景全体のプレビュー。",
+              "音楽の試聴。",
+              "アイテムを探しやすく、着せ替えしやすくなりました。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "実績とコレクション",
+        "blocks": [
+          {
+            "list": [
+              "背景と音楽のコレクションに新しいトロフィーが2つ追加されました。",
+              "全27個のトロフィーのデザインを一新しました。",
+              "アクセサリー収集目標のうち4つで必要数が1個減りました。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "動作と使いやすさの改善",
+        "blocks": [
+          {
+            "list": [
+              "Android版のダウンロードサイズを縮小しました。",
+              "セーブとデータ復元の安定性を向上しました。",
+              "オープニングアニメーションを中断した際の不具合を修正しました。"
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "配信日",
+    "intro": [
+      "新しい世界、新しい音楽、新しい衣装。さらに新しいプラットフォームへ。",
+      "今回のアップデートでは、新しいカスタマイズ要素、タッチに反応する風景、集められる報酬が加わり、NumblopがいよいよiOSにも登場します。"
+    ],
+    "outro": [
+      "もっと多くの世界を冒険し、報酬を集め、自分に合った遊び方を見つけましょう。",
+      "Numblopはこれからも、広告なしで気軽に楽しめて、上達を実感できる九九の練習を届けます。",
+      "{date}にお会いしましょう！",
+      "Numblopを遊び、応援してくださってありがとうございます！"
+    ]
+  },
+  "ko": {
+    "slug": "seom-neomeo-eopdeiteu",
+    "title": "섬 너머 업데이트",
+    "platform": "Numblop이 {date} iOS에 출시됩니다. Android에서는 Google Play, 웹에서는 브라우저, iOS에서는 출시일부터 App Store를 통해 플레이할 수 있습니다.",
+    "summary": "광고 없는 구구단 게임에 배경 4종, 음악 4곡, 터치에 반응하는 환경, Grumpy 컬렉션이 추가됩니다.",
+    "sections": [
+      {
+        "heading": "새로운 플랫폼 – iOS",
+        "blocks": [
+          {
+            "p": "Numblop이 {date} iOS에 출시됩니다."
+          },
+          {
+            "p": "iOS 출시로 Numblop을 세 가지 플랫폼에서 플레이할 수 있습니다."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "웹 브라우저"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "새로운 배경과 음악",
+        "blocks": [
+          {
+            "p": "잠금 해제할 수 있는 네 가지 테마로 게임을 꾸며 보세요."
+          },
+          {
+            "list": [
+              "숲",
+              "바다",
+              "우주",
+              "겨울"
+            ]
+          },
+          {
+            "p": "배경 4종과 음악 4곡을 잠금 해제하기 전에 미리 보고 들을 수 있습니다. 잠금 해제 후에는 원하는 조합으로 이용할 수 있으며, 모든 테마는 오프라인에서도 작동합니다."
+          }
+        ]
+      },
+      {
+        "heading": "새로운 꾸미기 컬렉션 – Grumpy",
+        "blocks": [
+          {
+            "p": "새로운 꾸미기 아이템 네 가지로 Numblop에게 장난기 넘치는 모습을 만들어 주세요."
+          },
+          {
+            "list": [
+              "Grumpy 모자",
+              "Grumpy 안경",
+              "Grumpy 목걸이",
+              "Grumpy 신발"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "상호작용 환경",
+        "blocks": [
+          {
+            "list": [
+              "풍경을 탭하거나 길게 누르면 테마에 어울리는 입자 효과가 나타납니다.",
+              "환경마다 다른 시각 효과를 발견하세요."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "새로워진 꾸미기 상점",
+        "blocks": [
+          {
+            "list": [
+              "그림이 있는 새로운 카테고리 탭.",
+              "전체 배경 미리보기.",
+              "음악 미리듣기.",
+              "더 편리한 탐색 및 꾸미기."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "도전 과제와 컬렉션",
+        "blocks": [
+          {
+            "list": [
+              "배경 및 음악 컬렉션에 새 트로피가 2개 추가됩니다.",
+              "트로피 27개 모두 디자인이 새로워졌습니다.",
+              "액세서리 수집 목표 4개의 필요 아이템 수가 각각 하나씩 줄었습니다."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "성능 및 편의성 개선",
+        "blocks": [
+          {
+            "list": [
+              "Android 다운로드 크기를 줄였습니다.",
+              "저장 및 저장 데이터 복구의 안정성을 높였습니다.",
+              "오프닝 애니메이션을 중단할 때 발생하던 문제를 수정했습니다."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "출시일",
+    "intro": [
+      "새로운 세계, 새로운 음악, 새로운 의상. 그리고 새로운 플랫폼.",
+      "이번 업데이트에서는 새로운 꾸미기 옵션, 터치에 반응하는 환경, 수집할 수 있는 보상이 추가되며 Numblop이 iOS에도 출시됩니다."
+    ],
+    "outro": [
+      "탐험할 세계도, 모을 보상도, 플레이할 방법도 더 많아졌습니다.",
+      "Numblop은 앞으로도 광고 없이 쉽고 재미있게 구구단을 연습하고 성취감을 느낄 수 있도록 돕습니다.",
+      "{date}에 만나요!",
+      "Numblop을 플레이하고 응원해 주셔서 감사합니다!"
+    ]
+  },
+  "tr": {
+    "slug": "adalarin-otesi-guncellemesi",
+    "title": "Adaların Ötesi güncellemesi",
+    "platform": "Numblop {date} tarihinde iOS’a geliyor. Android’de Google Play üzerinden, web tarayıcısında veya çıkış gününden itibaren iOS’ta App Store üzerinden oynayabilirsiniz.",
+    "summary": "Reklamsız çarpım tablosu oyununa dört arka plan, dört müzik parçası, etkileşimli ortamlar ve Grumpy koleksiyonu ekleniyor.",
+    "sections": [
+      {
+        "heading": "Yeni platform – iOS",
+        "blocks": [
+          {
+            "p": "Numblop {date} tarihinde iOS’a geliyor."
+          },
+          {
+            "p": "iOS’un eklenmesiyle Numblop üç platformda oynanabilecek."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Web tarayıcısı"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Yeni arka planlar ve müzikler",
+        "blocks": [
+          {
+            "p": "Kilidi açılabilen dört temayla oyunu kişiselleştirin."
+          },
+          {
+            "list": [
+              "Orman",
+              "Deniz",
+              "Uzay",
+              "Kış"
+            ]
+          },
+          {
+            "p": "Dört arka planı ve dört müzik parçasını kilitlerini açmadan önce önizleyin, sonra istediğiniz gibi eşleştirin. Tüm temalar çevrimdışı çalışır."
+          }
+        ]
+      },
+      {
+        "heading": "Yeni aksesuar koleksiyonu – Grumpy",
+        "blocks": [
+          {
+            "p": "Dört yeni aksesuarla Numblop’a yaramaz bir görünüm kazandırın."
+          },
+          {
+            "list": [
+              "Grumpy şapka",
+              "Grumpy gözlük",
+              "Grumpy kolye",
+              "Grumpy ayakkabı"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Etkileşimli ortamlar",
+        "blocks": [
+          {
+            "list": [
+              "Temaya uygun parçacık efektlerini başlatmak için manzaraya dokunun veya basılı tutun.",
+              "Her ortamın kendine özgü görsel efektlerini keşfedin."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Yenilenen kıyafet mağazası",
+        "blocks": [
+          {
+            "list": [
+              "Resimli yeni kategori sekmeleri.",
+              "Tam arka plan önizlemeleri.",
+              "Dinlenebilir müzik örnekleri.",
+              "Daha kolay gezinme ve kişiselleştirme."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Başarımlar ve koleksiyonlar",
+        "blocks": [
+          {
+            "list": [
+              "Arka plan ve müzik koleksiyonları için iki yeni kupa.",
+              "27 kupanın tamamı için baştan tasarlanan görseller.",
+              "Dört aksesuar toplama hedefi birer eşya daha az gerektiriyor."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Performans ve kullanım kolaylığı",
+        "blocks": [
+          {
+            "list": [
+              "Android indirme boyutu küçültüldü.",
+              "Kayıt ve kayıt kurtarma daha güvenilir hale geldi.",
+              "Açılış animasyonu kesildiğinde oluşan sorun düzeltildi."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Çıkış tarihi",
+    "intro": [
+      "Yeni dünyalar. Yeni müzikler. Yeni kıyafetler. Bir de yeni platform.",
+      "Güncelleme yeni kişiselleştirme seçenekleri, etkileşimli ortamlar, toplanabilir ödüller ve Numblop için önemli bir dönüm noktası getiriyor – iOS çıkışı."
+    ],
+    "outro": [
+      "Keşfedilecek daha çok dünya. Toplanacak daha çok ödül. Daha çok oynama seçeneği.",
+      "Numblop, çarpım tablosu alıştırmalarını reklamsız, eğlenceli, ödüllendirici ve erişilebilir kılmaya devam ediyor.",
+      "{date} tarihinde görüşmek üzere!",
+      "Numblop’u oynadığınız ve desteklediğiniz için teşekkürler!"
+    ]
+  },
+  "vi": {
+    "slug": "cap-nhat-ben-kia-nhung-hon-dao",
+    "title": "Bản cập nhật Bên kia những hòn đảo",
+    "platform": "Numblop ra mắt trên iOS vào {date}. Bạn có thể chơi trên Android qua Google Play, trên trình duyệt web hoặc trên iOS qua App Store từ ngày ra mắt.",
+    "summary": "Trò chơi luyện bảng cửu chương không quảng cáo có thêm bốn hình nền, bốn bản nhạc, cảnh tương tác và bộ sưu tập Grumpy.",
+    "sections": [
+      {
+        "heading": "Nền tảng mới – iOS",
+        "blocks": [
+          {
+            "p": "Numblop ra mắt trên iOS vào {date}."
+          },
+          {
+            "p": "Với phiên bản iOS, Numblop sẽ có mặt trên ba nền tảng."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Trình duyệt web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hình nền và âm nhạc mới",
+        "blocks": [
+          {
+            "p": "Cá nhân hóa trò chơi với bốn chủ đề có thể mở khóa."
+          },
+          {
+            "list": [
+              "Rừng",
+              "Biển",
+              "Không gian",
+              "Mùa đông"
+            ]
+          },
+          {
+            "p": "Xem trước bốn hình nền và nghe thử bốn bản nhạc trước khi mở khóa, rồi ghép theo ý thích. Tất cả chủ đề đều dùng được ngoại tuyến."
+          }
+        ]
+      },
+      {
+        "heading": "Bộ sưu tập phụ kiện mới – Grumpy",
+        "blocks": [
+          {
+            "p": "Tạo vẻ tinh nghịch cho Numblop với bốn phụ kiện mới."
+          },
+          {
+            "list": [
+              "Mũ Grumpy",
+              "Kính Grumpy",
+              "Vòng cổ Grumpy",
+              "Giày Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cảnh tương tác",
+        "blocks": [
+          {
+            "list": [
+              "Chạm hoặc nhấn giữ khung cảnh để kích hoạt hiệu ứng hạt theo chủ đề.",
+              "Khám phá hiệu ứng hình ảnh riêng của từng cảnh."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cửa hàng trang phục được thiết kế lại",
+        "blocks": [
+          {
+            "list": [
+              "Thẻ danh mục mới có hình minh họa.",
+              "Bản xem trước đầy đủ của hình nền.",
+              "Các đoạn nhạc nghe thử.",
+              "Duyệt cửa hàng và tùy chỉnh dễ dàng hơn."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Thành tích và bộ sưu tập",
+        "blocks": [
+          {
+            "list": [
+              "Hai cúp mới cho bộ sưu tập hình nền và âm nhạc.",
+              "Hình ảnh mới hoàn toàn cho cả 27 cúp.",
+              "Bốn mục tiêu sưu tập phụ kiện cần ít hơn một món."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hiệu năng và trải nghiệm chơi",
+        "blocks": [
+          {
+            "list": [
+              "Bản tải xuống trên Android nhỏ hơn.",
+              "Lưu và khôi phục tiến trình đáng tin cậy hơn.",
+              "Đã sửa lỗi khi ngắt hoạt ảnh mở đầu."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Ngày phát hành",
+    "intro": [
+      "Thế giới mới. Âm nhạc mới. Trang phục mới. Và một nền tảng mới.",
+      "Bản cập nhật mang đến thêm tùy chọn cá nhân hóa, cảnh tương tác, phần thưởng để sưu tầm và một cột mốc quan trọng của Numblop – ra mắt trên iOS."
+    ],
+    "outro": [
+      "Thêm thế giới để khám phá. Thêm phần thưởng để sưu tầm. Thêm cách để chơi.",
+      "Numblop tiếp tục giúp việc luyện bảng cửu chương trở nên vui, dễ tiếp cận và có phần thưởng, không có quảng cáo.",
+      "Hẹn gặp bạn vào {date}!",
+      "Cảm ơn bạn đã chơi và ủng hộ Numblop!"
+    ]
+  },
+  "id": {
+    "slug": "pembaruan-melampaui-pulau",
+    "title": "Pembaruan Melampaui Pulau",
+    "platform": "Numblop hadir di iOS pada {date}. Mainkan di Android melalui Google Play, di peramban web, atau di iOS melalui App Store mulai hari peluncuran.",
+    "summary": "Game latihan perkalian bebas iklan ini mendapat empat latar, empat trek musik, lingkungan interaktif, dan koleksi Grumpy.",
+    "sections": [
+      {
+        "heading": "Platform baru – iOS",
+        "blocks": [
+          {
+            "p": "Numblop hadir di iOS pada {date}."
+          },
+          {
+            "p": "Dengan hadirnya versi iOS, Numblop akan tersedia di tiga platform."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Peramban web"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Latar dan musik baru",
+        "blocks": [
+          {
+            "p": "Sesuaikan permainan dengan empat tema yang bisa dibuka."
+          },
+          {
+            "list": [
+              "Hutan",
+              "Laut",
+              "Luar Angkasa",
+              "Musim Dingin"
+            ]
+          },
+          {
+            "p": "Lihat keempat latar dan dengarkan keempat trek musik sebelum membukanya, lalu padukan sesukamu. Semua tema bisa digunakan secara offline."
+          }
+        ]
+      },
+      {
+        "heading": "Koleksi aksesori baru – Grumpy",
+        "blocks": [
+          {
+            "p": "Beri Numblop tampilan jahil dengan empat aksesori baru."
+          },
+          {
+            "list": [
+              "Topi Grumpy",
+              "Kacamata Grumpy",
+              "Kalung Grumpy",
+              "Sepatu Grumpy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Lingkungan interaktif",
+        "blocks": [
+          {
+            "list": [
+              "Ketuk atau tahan pemandangan untuk memicu efek partikel sesuai tema.",
+              "Temukan efek visual unik di tiap lingkungan."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Toko pakaian yang diperbarui",
+        "blocks": [
+          {
+            "list": [
+              "Tab kategori baru dengan ilustrasi.",
+              "Pratinjau latar lengkap.",
+              "Cuplikan musik yang bisa didengarkan.",
+              "Lebih mudah menjelajah dan menyesuaikan permainan."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pencapaian dan koleksi",
+        "blocks": [
+          {
+            "list": [
+              "Dua trofi koleksi baru untuk latar dan musik.",
+              "Desain yang sepenuhnya baru untuk semua 27 trofi.",
+              "Empat target koleksi aksesori memerlukan satu item lebih sedikit."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Performa dan kenyamanan bermain",
+        "blocks": [
+          {
+            "list": [
+              "Ukuran unduhan Android lebih kecil.",
+              "Penyimpanan dan pemulihan progres lebih andal.",
+              "Masalah saat animasi pembuka dihentikan telah diperbaiki."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Tanggal rilis",
+    "intro": [
+      "Dunia baru. Musik baru. Pakaian baru. Dan satu platform baru.",
+      "Pembaruan ini menghadirkan lebih banyak pilihan kustomisasi, lingkungan interaktif, hadiah untuk dikoleksi, dan pencapaian penting bagi Numblop – peluncuran di iOS."
+    ],
+    "outro": [
+      "Lebih banyak dunia untuk dijelajahi. Lebih banyak hadiah untuk dikoleksi. Lebih banyak cara bermain.",
+      "Numblop terus membuat latihan perkalian menyenangkan, memuaskan, dan mudah diakses, tanpa iklan.",
+      "Sampai jumpa pada {date}!",
+      "Terima kasih sudah memainkan dan mendukung Numblop!"
+    ]
+  },
+  "hu": {
+    "slug": "frissites-a-szigeteken-tul",
+    "title": "Frissítés a szigeteken túl",
+    "platform": "A Numblop {date} jelenik meg iOS-re. Androidon a Google Playen keresztül, böngészőben, a megjelenés napjától pedig iOS-en az App Store-on keresztül játszhatsz.",
+    "summary": "A reklámmentes szorzótáblajáték négy háttérrel, négy zeneszámmal, interaktív környezetekkel és a Grumpy kollekcióval bővül.",
+    "sections": [
+      {
+        "heading": "Új platform – iOS",
+        "blocks": [
+          {
+            "p": "A Numblop {date} jelenik meg iOS-re."
+          },
+          {
+            "p": "Az iOS-es megjelenéssel a Numblop három platformon lesz elérhető."
+          },
+          {
+            "list": [
+              "Android",
+              "iOS",
+              "Webböngésző"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Új hátterek és zenék",
+        "blocks": [
+          {
+            "p": "Szabd személyre a játékot négy feloldható témával."
+          },
+          {
+            "list": [
+              "Erdő",
+              "Tenger",
+              "Űr",
+              "Tél"
+            ]
+          },
+          {
+            "p": "Nézd meg a négy hátteret és hallgasd meg a négy zeneszámot feloldás előtt, utána pedig párosítsd őket kedved szerint. Minden téma offline is működik."
+          }
+        ]
+      },
+      {
+        "heading": "Új kiegészítőkollekció – Grumpy",
+        "blocks": [
+          {
+            "p": "Adj a Numblopnak csibészes külsőt négy új kiegészítővel."
+          },
+          {
+            "list": [
+              "Grumpy kalap",
+              "Grumpy szemüveg",
+              "Grumpy nyaklánc",
+              "Grumpy cipő"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Interaktív környezetek",
+        "blocks": [
+          {
+            "list": [
+              "Érintsd meg a tájat, vagy tartsd rajta az ujjad a témához illő részecskeeffektusok elindításához.",
+              "Fedezd fel minden környezet saját vizuális effektusait."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Megújult ruhabolt",
+        "blocks": [
+          {
+            "list": [
+              "Új, illusztrált kategóriafülek.",
+              "A teljes háttér előnézete.",
+              "Meghallgatható zenei minták.",
+              "Könnyebb böngészés és testreszabás."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eredmények és gyűjtemények",
+        "blocks": [
+          {
+            "list": [
+              "Két új trófea jár a háttér- és zenegyűjteményekért.",
+              "Mind a 27 trófea teljesen új grafikát kapott.",
+              "Négy kiegészítőgyűjtési célhoz egy tárggyal kevesebb kell."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Teljesítmény és használhatóság",
+        "blocks": [
+          {
+            "list": [
+              "Kisebb letöltési méret Androidon.",
+              "Megbízhatóbb mentés és helyreállítás.",
+              "Javítottuk a nyitóanimáció megszakításakor fellépő hibát."
+            ]
+          }
+        ]
+      }
+    ],
+    "releaseLabel": "Megjelenés dátuma",
+    "intro": [
+      "Új világok. Új zenék. Új ruhák. És egy új platform.",
+      "A frissítés új testreszabási lehetőségeket, interaktív környezeteket, gyűjthető jutalmakat és egy fontos mérföldkövet hoz a Numblopnak – az iOS-es megjelenést."
+    ],
+    "outro": [
+      "Több világot fedezhetsz fel. Több jutalmat gyűjthetsz össze. Többféleképpen játszhatsz.",
+      "A Numblop továbbra is szórakoztatóvá, jutalmazóvá és hozzáférhetővé teszi a szorzótábla gyakorlását, reklámok nélkül.",
+      "Találkozunk {date}!",
+      "Köszönjük, hogy játszol a Numbloppal és támogatod a játékot!"
+    ]
+  }
+}
