@@ -33,7 +33,7 @@ function createArticle(locale: Locale): Article {
     linkLabel: title,
     excerpt: summary,
     image: {
-      src: '/screenshots/numblop-big-update-banner.webp',
+      src: '/screenshots/numblop-beyond-the-islands.webp',
       alt: titleWithBrand,
       width: 1672,
       height: 941,

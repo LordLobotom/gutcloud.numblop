@@ -69,6 +69,8 @@ export interface Article extends ContentDoc {
   /** Optional first-party video shown behind a privacy-preserving click facade. */
   video?: {
     youtubeId: string
+    /** First publication of the video, as an ISO 8601 datetime with timezone. */
+    uploadDate: string
     title: string
     playLabel: string
     privacyNote: string

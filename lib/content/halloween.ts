@@ -8,7 +8,7 @@ type HalloweenCopy = Omit<
   Article,
   'id' | 'published' | 'updated' | 'video'
 > & {
-  video: Omit<NonNullable<Article['video']>, 'youtubeId'>
+  video: Omit<NonNullable<Article['video']>, 'youtubeId' | 'uploadDate'>
 }
 
 function article(copy: HalloweenCopy): Article {
@@ -25,6 +25,7 @@ function article(copy: HalloweenCopy): Article {
     },
     video: {
       youtubeId: VIDEO_ID,
+      uploadDate: '2026-10-23T20:50:35+00:00',
       ...copy.video,
       poster: {
         src: '/posts/halloween-numblop.webp',

@@ -197,7 +197,7 @@ export function ArticleJsonLd({
               thumbnailUrl: article.image
                 ? absoluteUrl(article.image.src)
                 : `https://i.ytimg.com/vi/${article.video.youtubeId}/hqdefault.jpg`,
-              uploadDate: article.published,
+              uploadDate: article.video.uploadDate,
               contentUrl: `https://www.youtube.com/watch?v=${article.video.youtubeId}`,
               embedUrl: `https://www.youtube-nocookie.com/embed/${article.video.youtubeId}`,
             }
