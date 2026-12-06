@@ -1,4 +1,4 @@
-# numblop-landing
+# gutcloud.numblop
 
 Twenty-language marketing landing page for [Numblop](https://numblop.gutcloud.cz/) —
 an adaptive multiplication-practice game for children built in Godot
