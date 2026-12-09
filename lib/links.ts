@@ -6,7 +6,7 @@ export const GOOGLE_PLAY_APP_ID = 'cz.gutcloud.numblop'
 
 export const GOOGLE_PLAY_URL = `https://play.google.com/store/apps/details?id=${GOOGLE_PLAY_APP_ID}`
 
-export const APP_STORE_URL = 'https://apps.apple.com/app/6840947873'
+export const APP_STORE_URL = 'https://apps.apple.com/app/numblop-multiplication-game/id6840947873'
 
 // The Godot web export, served by the same nginx from ../Numblop's build.
 export const WEB_BUILD_URL = '/play/'
